@@ -1,0 +1,3133 @@
+[
+  {
+    "id": "2603.25562",
+    "title": "Revisiting On-Policy Distillation: Empirical Failure Modes and Simple Fixes",
+    "short_name": "Revisiting OPD",
+    "author_code_url": "https://github.com/hhh675597/revisiting_opd",
+    "read_version": "arXiv 2603.25562v2",
+    "snapshots": [
+      {
+        "repo": "hhh675597/revisiting_opd",
+        "commit": "f32f284f25bae5b16d2d44ee336b52851dccc736",
+        "commit_url": "https://github.com/hhh675597/revisiting_opd/tree/f32f284f25bae5b16d2d44ee336b52851dccc736",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py",
+          "examples/opd/opd_alfworld_qwen2.5_7b_it.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.12275",
+    "title": "On-Policy Context Distillation for Language Models",
+    "short_name": "OPCD",
+    "author_code_url": "https://github.com/microsoft/LMOps/tree/main/opcd",
+    "read_version": "arXiv 2602.12275v2",
+    "snapshots": [
+      {
+        "repo": "microsoft/LMOps",
+        "commit": "6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "commit_url": "https://github.com/microsoft/LMOps/tree/6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "selected_files": [
+          "opcd/verl/verl/trainer/ppo/core_algos.py",
+          "opcd/scripts/math_eval.sh",
+          "opcd/verl/verl/trainer/ppo/ray_trainer.py",
+          "opcd/verl/verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.12125",
+    "title": "Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation",
+    "short_name": "G-OPD / ExOPD",
+    "author_code_url": "https://github.com/RUCBM/G-OPD",
+    "read_version": "arXiv 2602.12125v2",
+    "snapshots": [
+      {
+        "repo": "RUCBM/G-OPD",
+        "commit": "37371a4c31ad7947746200d234161769191f4748",
+        "commit_url": "https://github.com/RUCBM/G-OPD/tree/37371a4c31ad7947746200d234161769191f4748",
+        "selected_files": [
+          "math_eval/run_eval_math.sh",
+          "code_eval/scripts/run_lcb_gen.sh",
+          "verl/verl/workers/actor/dp_actor.py",
+          "verl/examples/g_opd/run_qwen3-4b-g-opd.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2601.20802",
+    "title": "Reinforcement Learning via Self-Distillation",
+    "short_name": "SDPO",
+    "author_code_url": "https://github.com/lasgroup/SDPO",
+    "read_version": "arXiv 2601.20802v2",
+    "snapshots": [
+      {
+        "repo": "lasgroup/SDPO",
+        "commit": "7c457fc1b1f636ae794eb0362ba37d4743b06fbc",
+        "commit_url": "https://github.com/lasgroup/SDPO/tree/7c457fc1b1f636ae794eb0362ba37d4743b06fbc",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "verl/trainer/config/sdpo.yaml",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2601.19897",
+    "title": "Self-Distillation Enables Continual Learning",
+    "short_name": "SDFT",
+    "author_code_url": "https://github.com/idanshen/Self-Distillation",
+    "read_version": "arXiv 2601.19897v2",
+    "snapshots": [
+      {
+        "repo": "idanshen/Self-Distillation",
+        "commit": "d77573212fa0a3ae2eeb64b9b44db1c251f75e3e",
+        "commit_url": "https://github.com/idanshen/Self-Distillation/tree/d77573212fa0a3ae2eeb64b9b44db1c251f75e3e",
+        "selected_files": [
+          "distil_trainer.py",
+          "eval_science.py",
+          "eval_tooluse.py",
+          "distil_config.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2601.18734",
+    "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+    "short_name": "OPSD",
+    "author_code_url": "https://github.com/siyan-zhao/OPSD",
+    "read_version": "arXiv 2601.18734v4",
+    "snapshots": [
+      {
+        "repo": "siyan-zhao/OPSD",
+        "commit": "ae7d2519e94920c4eb6206c0c26de46d9c50abae",
+        "commit_url": "https://github.com/siyan-zhao/OPSD/tree/ae7d2519e94920c4eb6206c0c26de46d9c50abae",
+        "selected_files": [
+          "grpo_train.py",
+          "opsd_train.py",
+          "opsd_trainer.py",
+          "sft_train.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2503.07067",
+    "title": "DistiLLM-2: A Contrastive Approach Boosts the Distillation of LLMs",
+    "short_name": "DistiLLM-2",
+    "author_code_url": "https://github.com/jongwooko/distillm-2",
+    "read_version": "arXiv 2503.07067v2",
+    "snapshots": [
+      {
+        "repo": "jongwooko/distillm-2",
+        "commit": "fe4cf9bfbb4f83219dd1d69219800164b59685fa",
+        "commit_url": "https://github.com/jongwooko/distillm-2/tree/fe4cf9bfbb4f83219dd1d69219800164b59685fa",
+        "selected_files": [
+          "src/distillm_trainer.py",
+          "training_configs/qwen2.5-1.5b-distillm2.yaml",
+          "eval/build_evaluation.py",
+          "src/run_distillm.py",
+          "eval/grading.py",
+          "eval/run.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2511.10643",
+    "title": "Black-Box On-Policy Distillation of Large Language Models",
+    "short_name": "GAD",
+    "author_code_url": "https://github.com/microsoft/LMOps/tree/main/gad",
+    "read_version": "arXiv 2511.10643v3",
+    "snapshots": [
+      {
+        "repo": "microsoft/LMOps",
+        "commit": "6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "commit_url": "https://github.com/microsoft/LMOps/tree/6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "selected_files": [
+          "gad/scripts/train/gpt5-chat-filtered-7b-adversarial-lr1e-6.sh",
+          "gad/local_docker.sh",
+          "gad/tools/export_lmsys_parquet.py",
+          "gad/scripts/generate/parallel_generate.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.05433",
+    "title": "CRISP: Compressed Reasoning via Iterative Self-Policy Distillation",
+    "short_name": "CRISP",
+    "author_code_url": "https://github.com/HJSang/CRISP_Reasoning_Compression",
+    "read_version": "arXiv 2603.05433v7",
+    "snapshots": [
+      {
+        "repo": "HJSang/CRISP_Reasoning_Compression",
+        "commit": "f99b4098bc9bbed923e96aac389d17aa69bd1f24",
+        "commit_url": "https://github.com/HJSang/CRISP_Reasoning_Compression/tree/f99b4098bc9bbed923e96aac389d17aa69bd1f24",
+        "selected_files": [
+          "workspace/src/self_distill_hybrid/opsd_trainer.py",
+          "workspace/scripts/sft/train_opsd.sh",
+          "workspace/src/self_distill_hybrid/opsd_worker.py",
+          "workspace/src/rewards/dual_path_math_verify.py",
+          "workspace/src/self_distill_hybrid/config/opsd_trainer.yaml",
+          "workspace/src/data/process_eval_data.py",
+          "workspace/src/self_distill_hybrid/sd_verifier.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.03128",
+    "title": "Self-Distilled RLVR",
+    "short_name": "RLSD",
+    "author_code_url": "https://github.com/iie-ycx/RLSD",
+    "read_version": "arXiv 2604.03128v2",
+    "snapshots": [
+      {
+        "repo": "iie-ycx/RLSD",
+        "commit": "aca313b978de4fb3a509ddf1831bf61fe597a2eb",
+        "commit_url": "https://github.com/iie-ycx/RLSD/tree/aca313b978de4fb3a509ddf1831bf61fe597a2eb",
+        "selected_files": [
+          "examples/visual_rl/rlsd_train.sh",
+          "verl/trainer/opsd_main.py",
+          "verl/trainer/opsd_trainer.py",
+          "verl/workers/actor/dp_opsd_actor.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.13016",
+    "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+    "short_name": "Rethinking OPD",
+    "author_code_url": "https://github.com/Thinking-Space/Rethinking-OPD",
+    "read_version": "arXiv 2604.13016v2",
+    "snapshots": [
+      {
+        "repo": "Thinking-Space/Rethinking-OPD",
+        "commit": "87d4f704aa8e895f133118eef720606d388d52cc",
+        "commit_url": "https://github.com/Thinking-Space/Rethinking-OPD/tree/87d4f704aa8e895f133118eef720606d388d52cc",
+        "selected_files": [
+          "verl/verl/trainer/ppo/core_algos.py",
+          "on_policy_distillation.sh",
+          "scripts/val/eval/gen_vllm.py",
+          "scripts/val/eval/grade.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.06387",
+    "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
+    "short_name": "AOPD",
+    "author_code_url": "https://github.com/stargazer319/AOPD",
+    "read_version": "arXiv 2605.06387v4",
+    "snapshots": [
+      {
+        "repo": "stargazer319/AOPD",
+        "commit": "ce015567f45ff5f9fd9a6e699b056c928ca08d4c",
+        "commit_url": "https://github.com/stargazer319/AOPD/tree/ce015567f45ff5f9fd9a6e699b056c928ca08d4c",
+        "selected_files": [
+          "qwen3_8b_aopd_distill.sh",
+          "qwen3_8b_gkd_distill.sh",
+          "qwen3_8b_opd_distill.sh",
+          "tool_alpaca_aopd_distill.sh",
+          "verl/utils/reward_score/math_robust.py",
+          "scripts/infer/general_inference.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.07865",
+    "title": "KL for a KL: On-Policy Distillation with Control Variate Baseline",
+    "short_name": "vOPD",
+    "author_code_url": "https://github.com/holi-lab/vOPD",
+    "read_version": "arXiv 2605.07865v2",
+    "snapshots": [
+      {
+        "repo": "holi-lab/vOPD",
+        "commit": "6e830374a7ed5a5a4160de4f2305bab7053345ad",
+        "commit_url": "https://github.com/holi-lab/vOPD/tree/6e830374a7ed5a5a4160de4f2305bab7053345ad",
+        "selected_files": [
+          "src/opd_train.py",
+          "src/opd_trainer.py",
+          "configs/training/default.yaml",
+          "configs/training/full-opd.yaml",
+          "scripts/run_eval.sh",
+          "src/evaluate.py",
+          "src/evaluate_math.py",
+          "src/evaluate_mcq.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2306.08543",
+    "title": "MiniLLM: On-Policy Distillation of Large Language Models",
+    "short_name": "MiniLLM",
+    "author_code_url": "https://github.com/microsoft/LMOps/tree/main/minillm",
+    "read_version": "arXiv 2306.08543v6",
+    "snapshots": [
+      {
+        "repo": "microsoft/LMOps",
+        "commit": "6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "commit_url": "https://github.com/microsoft/LMOps/tree/6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "selected_files": [
+          "minillm/evaluate_exposure_bias.py",
+          "minillm/evaluate_main.py",
+          "minillm/train_minillm.py",
+          "minillm/minillm/trainer.py",
+          "minillm/evaluate.py",
+          "minillm/scripts/gpt2/eval/eval_main_dolly.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.11609",
+    "title": "Anti-Self-Distillation for Reasoning RL via Pointwise Mutual Information",
+    "short_name": "AntiSD",
+    "author_code_url": "https://github.com/FloyedShen/AntiSD",
+    "read_version": "arXiv 2605.11609v1",
+    "snapshots": [
+      {
+        "repo": "FloyedShen/AntiSD",
+        "commit": "1ee032d57fac333d2420121ac07e66a072f5368f",
+        "commit_url": "https://github.com/FloyedShen/AntiSD/tree/1ee032d57fac333d2420121ac07e66a072f5368f",
+        "selected_files": [
+          "verl/workers/actor/dp_actor.py",
+          "recipe/antisd/_launchers/launch_short.sh",
+          "recipe/antisd/run/qwen3-8b/antisd.sh",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/utils/reward_score/math_reward.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.26790",
+    "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
+    "short_name": "OPID",
+    "author_code_url": "https://github.com/jinyangwu/OPID",
+    "read_version": "arXiv 2606.26790v1",
+    "snapshots": [
+      {
+        "repo": "jinyangwu/OPID",
+        "commit": "37a15a5f3c0f1ecc651e4be4a0c257b313fa0756",
+        "commit_url": "https://github.com/jinyangwu/OPID/tree/37a15a5f3c0f1ecc651e4be4a0c257b313fa0756",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "examples/opid_trainer/run_alfworld_opid_guide.sh",
+          "examples/opid_trainer/run_search_opid_guide.sh",
+          "opid/__init__.py",
+          "gigpo/core_gigpo.py",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2611.34397",
+    "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+    "short_name": "Uni-MOPD",
+    "author_code_url": "https://github.com/AmberHeart/Uni-MOPD",
+    "read_version": "arXiv 2611.34397v1",
+    "snapshots": [
+      {
+        "repo": "AmberHeart/Uni-MOPD",
+        "commit": "41106bed778a1533ed3b0f701d525acd2d9612bc",
+        "commit_url": "https://github.com/AmberHeart/Uni-MOPD/tree/41106bed778a1533ed3b0f701d525acd2d9612bc",
+        "selected_files": [
+          "configs/train/unimopd_uniform_rkl.yaml",
+          "ms-swift/swift/megatron/trainers/gkd_trainer.py",
+          "ms-swift/swift/megatron/trainers/vocab_parallel_utils.py",
+          "ms-swift/swift/trainers/rlhf_trainer/gkd_trainer.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "The archived root LICENSE at the listed commit contains Apache License2.0. Other components,data,models and services keep their own terms.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Apache-2.0",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2611.32472",
+    "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
+    "short_name": "STAR",
+    "author_code_url": "https://github.com/xiaolingdudu/STAR",
+    "read_version": "arXiv 2611.32472v1",
+    "snapshots": [
+      {
+        "repo": "xiaolingdudu/STAR",
+        "commit": "a72681e1bb2ef53907e46062b959a9a489625cf8",
+        "commit_url": "https://github.com/xiaolingdudu/STAR/tree/a72681e1bb2ef53907e46062b959a9a489625cf8",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "evaluation/routing_scoring.py",
+          "scripts/evaluate.py",
+          "scripts/train.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "The archived root LICENSE at the listed commit contains Apache License2.0. Other components,data,models and services keep their own terms.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Apache-2.0",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2601.07155",
+    "title": "Stable On-Policy Distillation through Adaptive Target Reformulation",
+    "short_name": "Veto",
+    "author_code_url": "https://github.com/jjun-0824/Veto",
+    "read_version": "arXiv 2601.07155v3",
+    "snapshots": [
+      {
+        "repo": "jjun-0824/Veto",
+        "commit": "0ff04a0de21e93bb7e13beaa55d37fd6975dd70e",
+        "commit_url": "https://github.com/jjun-0824/Veto/tree/0ff04a0de21e93bb7e13beaa55d37fd6975dd70e",
+        "selected_files": [
+          "config/kd_train.yaml",
+          "eval/eval_code.py",
+          "eval/eval_gsm.py",
+          "eval/eval_summ.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.02405",
+    "title": "Making Expert Reasoning Learnable with Self-Distillation",
+    "short_name": "DAIL (offline control)",
+    "author_code_url": "https://github.com/ethanm88/DAIL",
+    "read_version": "arXiv 2602.02405v2",
+    "snapshots": [
+      {
+        "repo": "ethanm88/DAIL",
+        "commit": "af48eb43ea8464ad575087f1a5acafedb6f3776c",
+        "commit_url": "https://github.com/ethanm88/DAIL/tree/af48eb43ea8464ad575087f1a5acafedb6f3776c",
+        "selected_files": [
+          "eval/collate_reasoning.sh",
+          "train/dail_train.py",
+          "train/training_file_utils.py",
+          "train/conf/train.yaml"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.06019",
+    "title": "Multi-Token Prediction via Self-Distillation",
+    "short_name": "MTP Self-Distillation",
+    "author_code_url": "https://github.com/jwkirchenbauer/mtp-lm",
+    "read_version": "arXiv 2602.06019v2",
+    "snapshots": [
+      {
+        "repo": "jwkirchenbauer/mtp-lm",
+        "commit": "167413ea3c0113a51c6f7f3f281f60324169c608",
+        "commit_url": "https://github.com/jwkirchenbauer/mtp-lm/tree/167413ea3c0113a51c6f7f3f281f60324169c608",
+        "selected_files": [
+          "litgpt/pretrain.py",
+          "litgpt/mtp.py",
+          "config_hub/lm_eval/default_mtp.yaml",
+          "config_hub/lm_eval/gsm8k_mtp8_ca90.yaml",
+          "litgpt/scripts/push_lmeval_metrics_to_wandb.py",
+          "litgpt/generate/base_mtp.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.12222",
+    "title": "Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training",
+    "short_name": "DDT / IDFT (offline control)",
+    "author_code_url": "https://github.com/zhangmiaosen2000/Towards-On-Policy-SFT",
+    "read_version": "arXiv 2602.12222v2",
+    "snapshots": [
+      {
+        "repo": "zhangmiaosen2000/Towards-On-Policy-SFT",
+        "commit": "dc9b5df31673dd2ecfebefe8963ec8a322dd9a6a",
+        "commit_url": "https://github.com/zhangmiaosen2000/Towards-On-Policy-SFT/tree/dc9b5df31673dd2ecfebefe8963ec8a322dd9a6a",
+        "selected_files": [
+          "IDFT/verl/trainer/fsdp_polylog_trainer.py",
+          "IDFT/verl/trainer/fsdp_sft_trainer.py",
+          "HintedDecoding/Run_HD_example.py",
+          "HintedDecoding/phi_utils.py",
+          "HintedDecoding/sampling/hinted_decoding.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.07079",
+    "title": "Entropy-Aware On-Policy Distillation of Language Models",
+    "short_name": "EOPD",
+    "author_code_url": "https://github.com/WLS04/EOPD",
+    "read_version": "arXiv 2603.07079v3",
+    "snapshots": [
+      {
+        "repo": "WLS04/EOPD",
+        "commit": "a09cc1fa3a457b61515ca1b5f3c3fff2252eccbb",
+        "commit_url": "https://github.com/WLS04/EOPD/tree/a09cc1fa3a457b61515ca1b5f3c3fff2252eccbb",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "verl/workers/actor/dp_actor.py",
+          "verl/trainer/main_eval.py",
+          "verl/trainer/config/evaluation.yaml",
+          "verl/trainer/ppo/on_policy_distill_trainer.py",
+          "verl/utils/reward_score/math_dapo.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.11178",
+    "title": "PACED: Distillation and On-Policy Self-Distillation at the Frontier of Student Competence",
+    "short_name": "PACED",
+    "author_code_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation",
+    "read_version": "arXiv 2603.11178v3",
+    "snapshots": [
+      {
+        "repo": "HJSang/OPSD_OnPolicyDistillation",
+        "commit": "39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "commit_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation/tree/39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "selected_files": [
+          "scripts/opd/train_opd.sh",
+          "src/opd/opd_trainer.py",
+          "src/opd/losses.py",
+          "src/opd/opd_worker.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.16856",
+    "title": "Online Experiential Learning for Language Models",
+    "short_name": "OEL",
+    "author_code_url": "https://github.com/microsoft/LMOps/tree/main/oel",
+    "read_version": "arXiv 2603.16856v2",
+    "snapshots": [
+      {
+        "repo": "microsoft/LMOps",
+        "commit": "6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "commit_url": "https://github.com/microsoft/LMOps/tree/6f53ef41c951de0962bbf27fe3f5819eabc8ce0e",
+        "selected_files": [
+          "oel/verl/verl/trainer/ppo/core_algos.py",
+          "oel/verl/verl/workers/actor/dp_actor.py",
+          "oel/usage_example.sh",
+          "oel/scripts/textgame_consolidate.sh",
+          "oel/scripts/textgame_eval_inturn.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.24472",
+    "title": "Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?",
+    "short_name": "Self-Distillation Degradation",
+    "author_code_url": "https://github.com/beanie00/self-distillation-analysis",
+    "read_version": "arXiv 2603.24472v4",
+    "snapshots": [
+      {
+        "repo": "beanie00/self-distillation-analysis",
+        "commit": "f067e2a80923c02f7385006c6020a5eef3eab9c5",
+        "commit_url": "https://github.com/beanie00/self-distillation-analysis/tree/f067e2a80923c02f7385006c6020a5eef3eab9c5",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "analyzing_reasoning_behavior/eval_with_hint.py",
+          "eval/check_epistemic_tokens.py",
+          "eval/eval.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2602.02482",
+    "title": "Expanding the Capabilities of Reinforcement Learning via Text Feedback",
+    "short_name": "RLTF-SD / FM",
+    "author_code_url": "https://github.com/lili-chen/rltf",
+    "read_version": "arXiv 2602.02482v2",
+    "snapshots": [
+      {
+        "repo": "lili-chen/rltf",
+        "commit": "22ddfd7d16516702d252f8ed253b11afaeed782b",
+        "commit_url": "https://github.com/lili-chen/rltf/tree/22ddfd7d16516702d252f8ed253b11afaeed782b",
+        "selected_files": [
+          "tinker_cookbook/rl/train.py",
+          "tinker_cookbook/recipes/rltf/train_with_critique.py",
+          "experiments/reasoning/knights_knaves_sd.py",
+          "tinker_cookbook/rl/data_processing.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2603.10165",
+    "title": "OpenClaw-RL: Train Any Agent Simply by Talking",
+    "short_name": "OpenClaw-RL",
+    "author_code_url": "https://github.com/Gen-Verse/OpenClaw-RL",
+    "read_version": "arXiv 2603.10165v2",
+    "snapshots": [
+      {
+        "repo": "Gen-Verse/OpenClaw-RL",
+        "commit": "f48ac358adf9873b5cb2210f1cb234a52ed8a8a3",
+        "commit_url": "https://github.com/Gen-Verse/OpenClaw-RL/tree/f48ac358adf9873b5cb2210f1cb234a52ed8a8a3",
+        "selected_files": [
+          "openclaw-combine/openclaw_combine_select_rollout.py",
+          "openclaw-opd/topk_distillation_loss.py",
+          "openclaw-rl/oel/eval/personalization_evaluator.py",
+          "openclaw-combine/hint_opd_loss.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.12002",
+    "title": "Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision",
+    "short_name": "SD-Zero",
+    "author_code_url": "https://github.com/princeton-pli/Self-Distillation-Zero",
+    "read_version": "arXiv 2604.12002v2",
+    "snapshots": [
+      {
+        "repo": "princeton-pli/Self-Distillation-Zero",
+        "commit": "fdaeb0b0a88d111372a355260bf2235daa09ae13",
+        "commit_url": "https://github.com/princeton-pli/Self-Distillation-Zero/tree/fdaeb0b0a88d111372a355260bf2235daa09ae13",
+        "selected_files": [
+          "scripts/distill.sh",
+          "self-distillation/examples/configs/distillation_math.yaml",
+          "self-distillation/nemo_rl/algorithms/distillation.py",
+          "scripts/run_srt_data.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.13010",
+    "title": "Lightning OPD: Efficient Post-Training for Large Reasoning Models with Offline On-Policy Distillation",
+    "short_name": "Lightning OPD (offline control)",
+    "author_code_url": "https://github.com/jet-ai-projects/Lightning-OPD",
+    "read_version": "arXiv 2604.13010v3",
+    "snapshots": [
+      {
+        "repo": "jet-ai-projects/Lightning-OPD",
+        "commit": "cd6b559dfedf091c316c761d566e99dc62d14fb9",
+        "commit_url": "https://github.com/jet-ai-projects/Lightning-OPD/tree/cd6b559dfedf091c316c761d566e99dc62d14fb9",
+        "selected_files": [
+          "slime/rollout/on_policy_distillation.py",
+          "data_curation/prepare_lightning_opd.py",
+          "configs/lightning_opd/qwen3-4b-lightning-opd.py",
+          "slime/utils/ppo_utils.py",
+          "slime/utils/eval_config.py",
+          "configs/lightning_opd/qwen3-8b-lightning-opd.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.14084",
+    "title": "TIP: Token Importance in On-Policy Distillation",
+    "short_name": "TIP",
+    "author_code_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation",
+    "read_version": "arXiv 2604.14084v4",
+    "snapshots": [
+      {
+        "repo": "HJSang/OPSD_OnPolicyDistillation",
+        "commit": "39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "commit_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation/tree/39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "selected_files": [
+          "scripts/opd/train_opd.sh",
+          "src/opd/opd_trainer.py",
+          "src/opd/losses.py",
+          "src/opd/opd_worker.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.16830",
+    "title": "The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation",
+    "short_name": "CaOPD",
+    "author_code_url": "https://github.com/SalesforceAIResearch/CaOPD",
+    "read_version": "arXiv 2604.16830v1",
+    "snapshots": [
+      {
+        "repo": "SalesforceAIResearch/CaOPD",
+        "commit": "46624a0111d5697df0089ec66c1da249ce59f84c",
+        "commit_url": "https://github.com/SalesforceAIResearch/CaOPD/tree/46624a0111d5697df0089ec66c1da249ce59f84c",
+        "selected_files": [
+          "distil_trainer.py",
+          "eval/calibration_metrics.py",
+          "distil_config.py",
+          "main.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.20244",
+    "title": "Hybrid Policy Distillation for LLMs",
+    "short_name": "HPD (offline-prefix control)",
+    "author_code_url": "https://github.com/zwhong714/Hybrid-Policy-Distillation",
+    "read_version": "arXiv 2604.20244v2",
+    "snapshots": [
+      {
+        "repo": "zwhong714/Hybrid-Policy-Distillation",
+        "commit": "492b98c58dc66a8bc02cd360cf3a1d5aec0b5855",
+        "commit_url": "https://github.com/zwhong714/Hybrid-Policy-Distillation/tree/492b98c58dc66a8bc02cd360cf3a1d5aec0b5855",
+        "selected_files": [
+          "LlamaFactory/src/llamafactory/train/hpd.py",
+          "verl/recipe/HPD/dp_actor.py",
+          "verl/recipe/HPD/run_hpd.sh",
+          "evaluation/eval/eval.py",
+          "evaluation/eval/llm.py",
+          "evaluation/eval/objudge.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.10688",
+    "title": "SCOPE: Signal-Calibrated On-Policy Distillation Enhancement with Dual-Path Adaptive Weighting",
+    "short_name": "SCOPE",
+    "author_code_url": "https://github.com/machine981/SCOPE",
+    "read_version": "arXiv 2604.10688v2",
+    "snapshots": [
+      {
+        "repo": "machine981/SCOPE",
+        "commit": "f2d4a2a0e79c167a8ee15d50735f8d35348d3dc1",
+        "commit_url": "https://github.com/machine981/SCOPE/tree/f2d4a2a0e79c167a8ee15d50735f8d35348d3dc1",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "run_experiment_distill_1_5b.sh",
+          "verl/workers/actor/dp_actor.py",
+          "scripts/eval/eval_benchmark.py",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/utils/reward_score/math_robust.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.00642",
+    "title": "Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding",
+    "short_name": "GUI-SD",
+    "author_code_url": "https://github.com/zhangyan-ucas/GUI-SD-code",
+    "read_version": "arXiv 2605.00642v3",
+    "snapshots": [
+      {
+        "repo": "zhangyan-ucas/GUI-SD-code",
+        "commit": "76c0031daadd59de639f411fe8feeef69b7a44eb",
+        "commit_url": "https://github.com/zhangyan-ucas/GUI-SD-code/tree/76c0031daadd59de639f411fe8feeef69b7a44eb",
+        "selected_files": [
+          "GUI-SD_scripts/train.sh",
+          "swift/rlhf_trainers/gkd_trainer.py",
+          "swift/rlhf_trainers/opsd_trainer.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.01347",
+    "title": "MAD-OPD: Breaking the Ceiling in On-Policy Distillation via Multi-Agent Debate",
+    "short_name": "MAD-OPD",
+    "author_code_url": "https://github.com/chiefovoavicii/MAD-OPD",
+    "read_version": "arXiv 2605.01347v1",
+    "snapshots": [
+      {
+        "repo": "chiefovoavicii/MAD-OPD",
+        "commit": "6c7a66a96d7e942d25c2be57743b6b969584748d",
+        "commit_url": "https://github.com/chiefovoavicii/MAD-OPD/tree/6c7a66a96d7e942d25c2be57743b6b969584748d",
+        "selected_files": [
+          "mad_opd/trainers/mad_opd_core.py",
+          "mad_opd/trainers/mad_opd_trainer.py",
+          "mad_opd/_bootstrap.py",
+          "scripts/run_mad_opd.sh",
+          "eval/bfcl_eval.py",
+          "eval/livecodebench_eval.py",
+          "mad_opd/trainers/vllm_teacher_manager.py",
+          "mad_opd/_mad_opd_args.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.03677",
+    "title": "Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
+    "short_name": "Uni-OPD",
+    "author_code_url": "https://github.com/WenjinHou/Uni-OPD",
+    "read_version": "arXiv 2605.03677v2",
+    "snapshots": [
+      {
+        "repo": "WenjinHou/Uni-OPD",
+        "commit": "08fcec0f5e652d0f63724d31f53dd71bbcacba4a",
+        "commit_url": "https://github.com/WenjinHou/Uni-OPD/tree/08fcec0f5e652d0f63724d31f53dd71bbcacba4a",
+        "selected_files": [
+          "miles/miles/backends/training_utils/loss.py",
+          "miles/miles/utils/arguments.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.06188",
+    "title": "Hindsight Compacts but Does Not Repair: Rethinking On-Policy Self-Distillation in Reasoning Models",
+    "short_name": "Hindsight Compacts",
+    "author_code_url": "https://github.com/jaeh8nkim/hindsight",
+    "read_version": "arXiv 2605.06188v2",
+    "snapshots": [
+      {
+        "repo": "jaeh8nkim/hindsight",
+        "commit": "df146f1f51daf39142f75e53930cd83da8b4f286",
+        "commit_url": "https://github.com/jaeh8nkim/hindsight/tree/df146f1f51daf39142f75e53930cd83da8b4f286",
+        "selected_files": [
+          "data.py",
+          "opsd.py",
+          "scripts/qwen3_8b.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.07711",
+    "title": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
+    "short_name": "SimCT",
+    "author_code_url": "https://github.com/sunjie279/SimCT",
+    "read_version": "arXiv 2605.07711v5",
+    "snapshots": [
+      {
+        "repo": "sunjie279/SimCT",
+        "commit": "cf0f33a0e6c967d4b74ea32b2dba12be01b73b9e",
+        "commit_url": "https://github.com/sunjie279/SimCT/tree/cf0f33a0e6c967d4b74ea32b2dba12be01b73b9e",
+        "selected_files": [
+          "kdflow/algorithms/simple_ctkd.py",
+          "kdflow/algorithms/span_ctkd.py",
+          "scripts/ctopd/qwen25_phi4_span_mix10k_lr5e-7.sh"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.05040",
+    "title": "Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization",
+    "short_name": "PBSD",
+    "author_code_url": "https://github.com/LucasXinYu/PBSD",
+    "read_version": "arXiv 2605.05040v2",
+    "snapshots": [
+      {
+        "repo": "LucasXinYu/PBSD",
+        "commit": "a6419407be9d39e75afc44446a057c75adc75a2d",
+        "commit_url": "https://github.com/LucasXinYu/PBSD/tree/a6419407be9d39e75afc44446a057c75adc75a2d",
+        "selected_files": [
+          "pbsd_train.py",
+          "pbsd_trainer.py",
+          "eval/evaluate_math.py"
+        ]
+      }
+    ],
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "licence_access": "File-header and README permission statements have their own component scope. Complete-repository licence text and downstream data/model rights require separate evidence.",
+    "submodules": "The selected set does not establish full-repository submodule presence,absence or pinned contents.",
+    "repository_licence": "Repository-wide permission is unestablished from the selected record;file headers and README claims retain their own scope.",
+    "availability": "fixed_commit_selected_files",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.06597",
+    "title": "UniSD: Towards a Unified Self-Distillation Framework for Large Language Models",
+    "short_name": "UniSD",
+    "author_code_url": "https://github.com/Ahren09/UniSD",
+    "read_version": "arXiv 2605.06597v3",
+    "snapshots": [
+      {
+        "repo": "Ahren09/UniSD",
+        "commit": "beef9a05611c20541e49ff1607fb44e2c97124fa",
+        "commit_url": "https://github.com/Ahren09/UniSD/tree/beef9a05611c20541e49ff1607fb44e2c97124fa",
+        "selected_files": [
+          "src/train/train_args.py",
+          "src/train/train_unisd.py",
+          "src/trainers/unisd_trainer.py",
+          "scripts/run_experiments.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.07804",
+    "title": "Prune-OPD: Efficient and Reliable On-Policy Distillation for Long-Horizon Reasoning",
+    "short_name": "Prune-OPD",
+    "author_code_url": "https://github.com/yangzhch6/Prune-OPD",
+    "read_version": "arXiv 2605.07804v3",
+    "snapshots": [
+      {
+        "repo": "yangzhch6/Prune-OPD",
+        "commit": "bff2e0006b180b539653d866cab74f1825be542e",
+        "commit_url": "https://github.com/yangzhch6/Prune-OPD/tree/bff2e0006b180b539653d866cab74f1825be542e",
+        "selected_files": [
+          "on_policy_distillation.sh",
+          "experiments_scripts/prune-opd-deepseek-r1-distill-qwen-1.5b-justrl-deepseek-1.5b.sh",
+          "verl/verl/trainer/ppo/ray_trainer.py",
+          "verl/verl/utils/prune_opd.py",
+          "scripts/val/eval/gen_vllm.py",
+          "scripts/val/eval/grade.py",
+          "verl/verl/workers/actor/dp_actor.py",
+          "verl/verl/workers/rollout/sglang_rollout/sglang_rollout.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.08737",
+    "title": "ErrOPD: When Does On-Policy Distillation Transfer Teacher Errors?",
+    "short_name": "ErrOPD",
+    "author_code_url": "https://github.com/LiXin97/ErrOPD",
+    "read_version": "arXiv 2605.08737v2",
+    "snapshots": [
+      {
+        "repo": "LiXin97/ErrOPD",
+        "commit": "9544c5ea30bc38e899b39c934ea36cb7953cf913",
+        "commit_url": "https://github.com/LiXin97/ErrOPD/tree/9544c5ea30bc38e899b39c934ea36cb7953cf913",
+        "selected_files": [
+          "scripts/score_core.py",
+          "scripts/opd_arms.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.08741",
+    "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+    "short_name": "OPHSD",
+    "author_code_url": "https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation",
+    "read_version": "arXiv 2605.08741v1",
+    "snapshots": [
+      {
+        "repo": "zzy1127/OPHSD-On-Policy-Harness-Self-Distillation",
+        "commit": "f55ccef01a7c68b19cb276955cb4dc7323ec3e1e",
+        "commit_url": "https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation/tree/f55ccef01a7c68b19cb276955cb4dc7323ec3e1e",
+        "selected_files": [
+          "ophsd_train/src/ophsd/batch_builder.py",
+          "ophsd_train/src/ophsd/losses.py",
+          "ophsd_train/src/ophsd/ophsd_trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.09548",
+    "title": "Crosslingual On-Policy Self-Distillation for Multilingual Reasoning",
+    "short_name": "COPSD",
+    "author_code_url": "https://github.com/cisnlp/COPSD",
+    "read_version": "arXiv 2605.09548v1",
+    "snapshots": [
+      {
+        "repo": "cisnlp/COPSD",
+        "commit": "4f4410730e9b6775a30d20f4b6e141cba2e87590",
+        "commit_url": "https://github.com/cisnlp/COPSD/tree/4f4410730e9b6775a30d20f4b6e141cba2e87590",
+        "selected_files": [
+          "multilingual_opsd_train.py",
+          "multilingual_opsd_trainer.py",
+          "african_langs_eval/evaluate_math.py",
+          "african_langs_scripts/run_all_opsd_4b_train.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.11739",
+    "title": "Learning to Foresee: Unveiling the Unlocking Efficiency of On-Policy Distillation",
+    "short_name": "EffOPD",
+    "author_code_url": "https://github.com/caiyuchen-ustc/EffOPD",
+    "read_version": "arXiv 2605.11739v3",
+    "snapshots": [
+      {
+        "repo": "caiyuchen-ustc/EffOPD",
+        "commit": "3b384903dddc9d139aa9cfe9f628dea5fc649c5b",
+        "commit_url": "https://github.com/caiyuchen-ustc/EffOPD/tree/3b384903dddc9d139aa9cfe9f628dea5fc649c5b",
+        "selected_files": [
+          "EffOPD/verl/examples/effopd/train_qwen3_4b_math.sh",
+          "EffOPD/verl/verl/trainer/config/ppo_trainer.yaml",
+          "EffOPD/verl/verl/trainer/ppo/ray_trainer.py",
+          "EffOPD/verl/verl/workers/fsdp_workers.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2611.27125",
+    "title": "When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation",
+    "short_name": "Learning Dynamics / KL Routing",
+    "author_code_url": "https://github.com/zhangxinnan123/learning-dynamic-opd",
+    "read_version": "arXiv 2611.27125v1",
+    "snapshots": [
+      {
+        "repo": "zhangxinnan123/learning-dynamic-opd",
+        "commit": "f145d4bbdf04221381f81aad5c7c4879d55d8ca8",
+        "commit_url": "https://github.com/zhangxinnan123/learning-dynamic-opd/tree/f145d4bbdf04221381f81aad5c7c4879d55d8ca8",
+        "selected_files": [
+          "verl/trainer/distillation/hybrid_masks.py",
+          "experiments/math/run_sft.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2611.26954",
+    "title": "Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation",
+    "short_name": "Future-OPSD",
+    "author_code_url": "https://github.com/Jingchensun/future-opsd",
+    "read_version": "arXiv 2611.26954v1",
+    "snapshots": [
+      {
+        "repo": "Jingchensun/future-opsd",
+        "commit": "265f110936d0189cad47eef41565b36c56ebc7ac",
+        "commit_url": "https://github.com/Jingchensun/future-opsd/tree/265f110936d0189cad47eef41565b36c56ebc7ac",
+        "selected_files": [
+          "eval/eval_model.sh",
+          "train/train_opsd.sh",
+          "train/rl/verl/trainer/ray_trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.02971",
+    "title": "Multilingual Safety Alignment via Self-Distillation",
+    "short_name": "MSD",
+    "author_code_url": "https://github.com/weiliang822/MSD",
+    "read_version": "arXiv 2605.02971v3",
+    "snapshots": [
+      {
+        "repo": "weiliang822/MSD",
+        "commit": "c7d9dcac42d46f6b0a6a7227f38fff02d63e88a4",
+        "commit_url": "https://github.com/weiliang822/MSD/tree/c7d9dcac42d46f6b0a6a7227f38fff02d63e88a4",
+        "selected_files": [
+          "scripts/train_qwen3_8b.sh",
+          "src/distil_trainer.py",
+          "main.py",
+          "src/distil_config.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.09725",
+    "title": "On-Policy Distillation with Best-of-N Teacher Rollout Selection",
+    "short_name": "BRTS",
+    "author_code_url": "https://github.com/BWGZK-keke/BRTS",
+    "read_version": "arXiv 2605.09725v3",
+    "snapshots": [
+      {
+        "repo": "BWGZK-keke/BRTS",
+        "commit": "3885b180f8ceb7c2240fa4c10b2f7519ec94b106",
+        "commit_url": "https://github.com/BWGZK-keke/BRTS/tree/3885b180f8ceb7c2240fa4c10b2f7519ec94b106",
+        "selected_files": [
+          "verl/verl/trainer/ppo/metric_utils.py",
+          "verl/verl/trainer/ppo/ray_trainer.py",
+          "verl/verl/workers/actor/dp_actor.py",
+          "forward.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.12483",
+    "title": "Beyond GRPO and On-Policy Distillation: An Empirical Sparse-to-Dense Reward Principle for Language-Model Post-Training",
+    "short_name": "Sparse-to-Dense",
+    "author_code_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation",
+    "read_version": "arXiv 2605.12483v5",
+    "snapshots": [
+      {
+        "repo": "HJSang/OPSD_OnPolicyDistillation",
+        "commit": "39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "commit_url": "https://github.com/HJSang/OPSD_OnPolicyDistillation/tree/39b3b0a5dccbc02b8f1908468bb685d2ea386d9a",
+        "selected_files": [
+          "scripts/opd/train_opd.sh",
+          "src/opd/opd_trainer.py",
+          "src/opd/losses.py",
+          "src/opd/opd_worker.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.12741",
+    "title": "Learning with Rare Success but Rich Feedback via Reflection-Enhanced Self-Distillation",
+    "short_name": "RESD",
+    "author_code_url": "https://github.com/horizon-llm/RESD",
+    "read_version": "arXiv 2605.12741v1",
+    "snapshots": [
+      {
+        "repo": "horizon-llm/RESD",
+        "commit": "edcf397518dd2df34e8827f336b283a99b13f97b",
+        "commit_url": "https://github.com/horizon-llm/RESD/tree/edcf397518dd2df34e8827f336b283a99b13f97b",
+        "selected_files": [
+          "selfevolve/resd/run_manufactoria_has_resd_stream_qwen3_4b_fsdp.sh",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py",
+          "selfevolve/resd/trainer/ppo/stream_trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.15155",
+    "title": "Self-Distilled Agentic Reinforcement Learning",
+    "short_name": "SDAR",
+    "author_code_url": "https://github.com/ZJU-REAL/SDAR",
+    "read_version": "arXiv 2605.15155v1",
+    "snapshots": [
+      {
+        "repo": "ZJU-REAL/SDAR",
+        "commit": "aef3e1460492ea4f6f3eefd0bf7836ebd75d7425",
+        "commit_url": "https://github.com/ZJU-REAL/SDAR/tree/aef3e1460492ea4f6f3eefd0bf7836ebd75d7425",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "verl/trainer/ppo/sdar_utils.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.13501",
+    "title": "Reward-Weighted On-Policy Distillation with an Open Property-Equivalence Verifier for NL-to-SVA Generation",
+    "short_name": "RWOPD / NL-to-SVA",
+    "author_code_url": "https://github.com/zanehpn/LLM4SVA",
+    "read_version": "arXiv 2605.13501v2",
+    "snapshots": [
+      {
+        "repo": "zanehpn/LLM4SVA",
+        "commit": "80658a9d77936e0f9bd0d98ec6dc98e56109297c",
+        "commit_url": "https://github.com/zanehpn/LLM4SVA/tree/80658a9d77936e0f9bd0d98ec6dc98e56109297c",
+        "selected_files": [
+          "eval/run_funcatk_eval.py",
+          "src/distillation.py",
+          "training/rwopd/run_opd_codev_to_qwen.py",
+          "src/pec_yosys.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.16865",
+    "title": "MixSD: Mixed Contextual Self-Distillation for Knowledge Injection",
+    "short_name": "MixSD (mixed-reference control)",
+    "author_code_url": "https://github.com/jiarui-liu/MixSD",
+    "read_version": "arXiv 2605.16865v3",
+    "snapshots": [
+      {
+        "repo": "jiarui-liu/MixSD",
+        "commit": "37eb349e658db0d75c3e689d4d198aa68e7f97d7",
+        "commit_url": "https://github.com/jiarui-liu/MixSD/tree/37eb349e658db0d75c3e689d4d198aa68e7f97d7",
+        "selected_files": [
+          "mixsd/train/knowledge_opsd/run_sft.py",
+          "mixsd/mix_distribution_sampling.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.17873",
+    "title": "HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents",
+    "short_name": "HINT-SD",
+    "author_code_url": "https://github.com/wgcyeo/HINT-SD",
+    "read_version": "arXiv 2605.17873v3",
+    "snapshots": [
+      {
+        "repo": "wgcyeo/HINT-SD",
+        "commit": "bc95b44192b06328a88773dbf3b345fa1c499093",
+        "commit_url": "https://github.com/wgcyeo/HINT-SD/tree/bc95b44192b06328a88773dbf3b345fa1c499093",
+        "selected_files": [
+          "src/train/self_distillation.py",
+          "scripts/train.sh",
+          "src/train/bfcl_feedback.py",
+          "src/train/trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.18740",
+    "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+    "short_name": "Vision-OPD",
+    "author_code_url": "https://github.com/VisionOPD/Vision-OPD",
+    "read_version": "arXiv 2605.18740v5",
+    "snapshots": [
+      {
+        "repo": "VisionOPD/Vision-OPD",
+        "commit": "3621e006e0c413643c3a1e1abe7ec406d1602c2c",
+        "commit_url": "https://github.com/VisionOPD/Vision-OPD/tree/3621e006e0c413643c3a1e1abe7ec406d1602c2c",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "eval/run_eval.sh",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.19447",
+    "title": "What and When to Distill: Selective Hindsight Distillation for Multi-Turn Agents",
+    "short_name": "SERL",
+    "author_code_url": "https://github.com/OliverLeeXZ/SERL",
+    "read_version": "arXiv 2605.19447v1",
+    "snapshots": [
+      {
+        "repo": "OliverLeeXZ/SERL",
+        "commit": "b33817457225ef92d7ee5e2868930fa4485a5fb7",
+        "commit_url": "https://github.com/OliverLeeXZ/SERL/tree/b33817457225ef92d7ee5e2868930fa4485a5fb7",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "recipe/serl/serl_ray_trainer.py",
+          "recipe/serl/config/serl_trainer.yaml",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.20258",
+    "title": "It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs",
+    "short_name": "SelfCI",
+    "author_code_url": "https://github.com/sw-programmer/SelfCI",
+    "read_version": "arXiv 2605.20258v2",
+    "snapshots": [
+      {
+        "repo": "sw-programmer/SelfCI",
+        "commit": "9cf9b2a53242c69e5f46150bbc34aea0859b98e4",
+        "commit_url": "https://github.com/sw-programmer/SelfCI/tree/9cf9b2a53242c69e5f46150bbc34aea0859b98e4",
+        "selected_files": [
+          "src/utils/selfci_trainer.py",
+          "run_selfci.sh",
+          "src/run_selfci.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.20643",
+    "title": "AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals",
+    "short_name": "AVSD",
+    "author_code_url": "https://github.com/duykhuongnguyen/AVSD",
+    "read_version": "arXiv 2605.20643v2",
+    "snapshots": [
+      {
+        "repo": "duykhuongnguyen/AVSD",
+        "commit": "3233099cb0b9992a89e6565d96d523685023a60d",
+        "commit_url": "https://github.com/duykhuongnguyen/AVSD/tree/3233099cb0b9992a89e6565d96d523685023a60d",
+        "selected_files": [
+          "scripts/math/train_avsd_qwen3_8b.sh",
+          "src/avsd/common/multiview_distill.py",
+          "src/avsd/math/trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "README_permission_evidence": "The author README contains a permission statement; its scope is distinct from a captured repository-root licence and upstream data/model terms."
+  },
+  {
+    "id": "2605.21606",
+    "title": "When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning",
+    "short_name": "PW-OPSD",
+    "author_code_url": "https://github.com/SaFo-Lab/PW-OPSD",
+    "read_version": "arXiv 2605.21606v1",
+    "snapshots": [
+      {
+        "repo": "SaFo-Lab/PW-OPSD",
+        "commit": "ae9573aed6648cef761d041f441bd3569d3457da",
+        "commit_url": "https://github.com/SaFo-Lab/PW-OPSD/tree/ae9573aed6648cef761d041f441bd3569d3457da",
+        "selected_files": [
+          "code/ea_opsd_train.py",
+          "code/ea_opsd_trainer.py",
+          "launchers/run_qwen4b_base_pwopsd_train.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.26844",
+    "title": "Not All Disagreement Is Learnable: Token Teachability in On-Policy Distillation",
+    "short_name": "TA-OPD",
+    "author_code_url": "https://github.com/wyy-code/TA-OPD",
+    "read_version": "arXiv 2605.26844v1",
+    "snapshots": [
+      {
+        "repo": "wyy-code/TA-OPD",
+        "commit": "ccdf21d2066466f3d616f63cd867cc49119c45e6",
+        "commit_url": "https://github.com/wyy-code/TA-OPD/tree/ccdf21d2066466f3d616f63cd867cc49119c45e6",
+        "selected_files": [
+          "ta_opd/slime_patch/slime/rollout/on_policy_distillation.py",
+          "scripts/train/run_teachability_opd_method_suite.sh",
+          "ta_opd/slime_patch/slime/rollout/tip_compat.py",
+          "slime_ta_opd/run_teachability_opd_method_suite_20260515.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.27186",
+    "title": "MAIGO: Mitigating Lost-in-Conversation with History-Cleaned On-Policy Self-Distillation",
+    "short_name": "MAIGO",
+    "author_code_url": "https://github.com/Chihaya-Anon-chan/MAIGO",
+    "read_version": "arXiv 2605.27186v2",
+    "snapshots": [
+      {
+        "repo": "Chihaya-Anon-chan/MAIGO",
+        "commit": "de024f0ed5c7ba07ee3b2b53feb30848627cc5a6",
+        "commit_url": "https://github.com/Chihaya-Anon-chan/MAIGO/tree/de024f0ed5c7ba07ee3b2b53feb30848627cc5a6",
+        "selected_files": [
+          "self_distillation/trainer.py",
+          "maigo/train.py",
+          "maigo/trainer.py",
+          "scripts/train_task.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.28014",
+    "title": "Beyond Imitation: Reflective On-Policy Self-Distillation for LLM Reasoning",
+    "short_name": "ROSD",
+    "author_code_url": "https://github.com/ZiqiZhao1/ROSD",
+    "read_version": "arXiv 2605.28014v2",
+    "snapshots": [
+      {
+        "repo": "ZiqiZhao1/ROSD",
+        "commit": "0bb030b1d9f7a3b4189e0a7eea8345da3283b5e8",
+        "commit_url": "https://github.com/ZiqiZhao1/ROSD/tree/0bb030b1d9f7a3b4189e0a7eea8345da3283b5e8",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "verl/trainer/config/sdpo.yaml",
+          "verl/trainer/ppo/ray_trainer.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.28791",
+    "title": "Skill-Conditioned Gated Self-Distillation for LLM Reasoning",
+    "short_name": "SGSD",
+    "author_code_url": "https://github.com/walawalagoose/SGSD",
+    "read_version": "arXiv 2605.28791v4",
+    "snapshots": [
+      {
+        "repo": "walawalagoose/SGSD",
+        "commit": "61298ff1afd5a7773e92229b895ea6a4c100f700",
+        "commit_url": "https://github.com/walawalagoose/SGSD/tree/61298ff1afd5a7773e92229b895ea6a4c100f700",
+        "selected_files": [
+          "opsd_trainer.py",
+          "sgsd_train.py",
+          "skill/sgsd_trainer.py",
+          "scripts/run_sgsd.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.00424",
+    "title": "Weak Critics Make Strong Learners: On-Policy Critique Distillation for Scalable Oversight",
+    "short_name": "OPCD (critique)",
+    "author_code_url": "https://github.com/jiakanglee/OPCD-Weak_critiques_strong",
+    "read_version": "arXiv 2606.00424v2",
+    "snapshots": [
+      {
+        "repo": "jiakanglee/OPCD-Weak_critiques_strong",
+        "commit": "b2a7da5b991aa3d4716fcd8de53dbe07bbe66a30",
+        "commit_url": "https://github.com/jiakanglee/OPCD-Weak_critiques_strong/tree/b2a7da5b991aa3d4716fcd8de53dbe07bbe66a30",
+        "selected_files": [
+          "README.md",
+          "OPCD/filter_train_by_rollout.py",
+          "OPCD/run_local_opcd.sh"
+        ],
+        "missing_requested_files": [
+          "requirements.txt",
+          "OPCD/run_local_grpo.sh"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision b2a7da5b991aa3d4716fcd8de53dbe07bbe66a30 has a 3-file selection covering Python/shell interfaces from verified immutable directory items: OPCD/filter_train_by_rollout.py, OPCD/run_local_opcd.sh; 2 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.02530",
+    "title": "SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment",
+    "short_name": "SafeSteer (localized OPD)",
+    "author_code_url": "https://github.com/Anjingkun/SafeSteer",
+    "read_version": "arXiv 2606.02530v2",
+    "snapshots": [
+      {
+        "repo": "Anjingkun/SafeSteer",
+        "commit": "d9f7822d2adeddc042a8607817bacd81f877a806",
+        "commit_url": "https://github.com/Anjingkun/SafeSteer/tree/d9f7822d2adeddc042a8607817bacd81f877a806",
+        "selected_files": [
+          "distil_trainer.py",
+          "distil_config.py",
+          "main.py",
+          "scripts/run_qwen3_4b.sh",
+          "utils/select_safe_tokens_via_activation.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.02684",
+    "title": "Filter, Then Reweight: Rethinking Optimization Granularity in On-Policy Distillation",
+    "short_name": "FiRe-OPD",
+    "author_code_url": "https://github.com/YuYingLi0/FiRe-OPD",
+    "read_version": "arXiv 2606.02684v2",
+    "snapshots": [
+      {
+        "repo": "YuYingLi0/FiRe-OPD",
+        "commit": "2e23cd6d67575978cec5fa697b852838ef6ab2ee",
+        "commit_url": "https://github.com/YuYingLi0/FiRe-OPD/tree/2e23cd6d67575978cec5fa697b852838ef6ab2ee",
+        "selected_files": [
+          "verl/verl/trainer/ppo/core_algos.py",
+          "verl/verl/workers/actor/dp_actor.py",
+          "verl/examples/fire_opd/run_fire_opd_single_teacher.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.03089",
+    "title": "Constitutional On-Policy Safe Distillation",
+    "short_name": "COPSD (constitutional)",
+    "author_code_url": "https://github.com/SII-FLEEECERmw/SafeC-OPSD",
+    "read_version": "arXiv 2606.03089v3",
+    "snapshots": [
+      {
+        "repo": "SII-FLEEECERmw/SafeC-OPSD",
+        "commit": "c98564b9120f1bdaea9c9793b241df0d3e47b07a",
+        "commit_url": "https://github.com/SII-FLEEECERmw/SafeC-OPSD/tree/c98564b9120f1bdaea9c9793b241df0d3e47b07a",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "examples/run_grpo_opsdgate.sh",
+          "reward_service/rewardfn_onpolicy_reward.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.04036",
+    "title": "Self-Distilled Policy Gradient",
+    "short_name": "SDPG",
+    "author_code_url": "https://github.com/lauyikfung/SDPG",
+    "read_version": "arXiv 2606.04036v1",
+    "snapshots": [
+      {
+        "repo": "lauyikfung/SDPG",
+        "commit": "b34e7b78c748a18b58a4b73c4d2743db0c397c78",
+        "commit_url": "https://github.com/lauyikfung/SDPG/tree/b34e7b78c748a18b58a4b73c4d2743db0c397c78",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "examples/rpg2_trainer/run_qwen3_4b_sdpg_boxed.sh",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.04703",
+    "title": "Rethinking Continual Experience Internalization for Self-Evolving LLM Agents",
+    "short_name": "Continual Experience Internalization",
+    "author_code_url": "https://github.com/RUCBM/ExpInternalization",
+    "read_version": "arXiv 2606.04703v1",
+    "snapshots": [
+      {
+        "repo": "RUCBM/ExpInternalization",
+        "commit": "61a3b4c952ee70204c8c389a605012db4f82954f",
+        "commit_url": "https://github.com/RUCBM/ExpInternalization/tree/61a3b4c952ee70204c8c389a605012db4f82954f",
+        "selected_files": [
+          "evaluation/run_react_infer.sh",
+          "experience_extraction/training_free_grpo/train_experience.py",
+          "experience_extraction/training_free_grpo/web/experience.py",
+          "experience_extraction/scripts/run_experience_summarize.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.06076",
+    "title": "Learning Visual Spatial Planning from Symbolic State via Modality-Gap-Aware Self-Distillation",
+    "short_name": "MGSD",
+    "author_code_url": "https://github.com/Oranger-l/MGSD",
+    "read_version": "arXiv 2606.06076v3",
+    "snapshots": [
+      {
+        "repo": "Oranger-l/MGSD",
+        "commit": "53b731ae228ece9107c43858c389f01205fe8179",
+        "commit_url": "https://github.com/Oranger-l/MGSD/tree/53b731ae228ece9107c43858c389f01205fe8179",
+        "selected_files": [
+          "EasyR1/verl/trainer/core_algos.py",
+          "LlamaFactory/examples/train_lora/qwen3vl_4b_vsp_tasks_perception_sft.sh",
+          "EasyR1/verl/trainer/ray_trainer.py",
+          "EasyR1/verl/trainer/ref_input_utils.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.06712",
+    "title": "Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation",
+    "short_name": "OPDLM",
+    "author_code_url": "https://github.com/divelab/OPDLM",
+    "read_version": "arXiv 2606.06712v1",
+    "snapshots": [
+      {
+        "repo": "divelab/OPDLM",
+        "commit": "3bb8bf60a882131aedccf43575f896be95eda0f0",
+        "commit_url": "https://github.com/divelab/OPDLM/tree/3bb8bf60a882131aedccf43575f896be95eda0f0",
+        "selected_files": [
+          "pure_inference/eval.py",
+          "pure_inference/run_eval_greedy_4B_base.sh",
+          "train/rl_sdar.py",
+          "scripts/general_pre_train/BD3LM_4B.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.08432",
+    "title": "Trajectory-Refined Distillation",
+    "short_name": "TRD (trajectory-refined)",
+    "author_code_url": "https://github.com/louieworth/trd",
+    "read_version": "arXiv 2606.08432v2",
+    "snapshots": [
+      {
+        "repo": "louieworth/trd",
+        "commit": "5f3894d776cb2b762a44e09f8ce8293a762e21af",
+        "commit_url": "https://github.com/louieworth/trd/tree/5f3894d776cb2b762a44e09f8ce8293a762e21af",
+        "selected_files": [
+          "recipe/opd/kl_trainer.py",
+          "recipe/opd/run/launch_training.py",
+          "recipe/opd/run/prepare_training_data.py",
+          "recipe/opd/run/run_kl_training.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.08719",
+    "title": "Thinking Without Images: Internalizing Visual Manipulation with On-Policy Self-Distillation",
+    "short_name": "Imagine-OPD",
+    "author_code_url": "https://github.com/walkeralan123/Imagine-OPD",
+    "read_version": "arXiv 2606.08719v1",
+    "snapshots": [
+      {
+        "repo": "walkeralan123/Imagine-OPD",
+        "commit": "d073ad030610f7c953f7488158990d3a06d574f4",
+        "commit_url": "https://github.com/walkeralan123/Imagine-OPD/tree/d073ad030610f7c953f7488158990d3a06d574f4",
+        "selected_files": [
+          "EasyR1/verl/trainer/core_algos.py",
+          "eval/run_vlmevalkit_local.py",
+          "EasyR1/verl/trainer/ray_trainer.py",
+          "EasyR1/verl/trainer/ref_input_utils.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.09456",
+    "title": "Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families",
+    "short_name": "Cross-Tokenizer OPD (DPCA)",
+    "author_code_url": "https://github.com/ivanniu/On-Policy-Distill",
+    "read_version": "arXiv 2606.09456v1",
+    "snapshots": [
+      {
+        "repo": "ivanniu/On-Policy-Distill",
+        "commit": "927a8264f2e303b7f82c2d331a58fd4240c8805a",
+        "commit_url": "https://github.com/ivanniu/On-Policy-Distill/tree/927a8264f2e303b7f82c2d331a58fd4240c8805a",
+        "selected_files": [
+          "verl/trainer/ppo/core_algos.py",
+          "cross_distill.sh",
+          "verl/workers/reward_manager/opd.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.10385",
+    "title": "Beyond Absolute Imitation: Anchored Residual Guidance for Privileged On-Policy Distillation",
+    "short_name": "AR-OPD",
+    "author_code_url": "https://github.com/vanhowe/AR-OPD",
+    "read_version": "arXiv 2606.10385v1",
+    "snapshots": [
+      {
+        "repo": "vanhowe/AR-OPD",
+        "commit": "9038dd5650ba87f8665f89d284a67857af7b0f01",
+        "commit_url": "https://github.com/vanhowe/AR-OPD/tree/9038dd5650ba87f8665f89d284a67857af7b0f01",
+        "selected_files": [
+          "code/distil_trainer.py",
+          "code/eval_math.py",
+          "code/scripts/launch_full_suite.sh",
+          "code/scripts/launch_main_experiments.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.11709",
+    "title": "RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation",
+    "short_name": "RLCSD",
+    "author_code_url": "https://github.com/THU-BPM/RLCSD",
+    "read_version": "arXiv 2606.11709v2",
+    "snapshots": [
+      {
+        "repo": "THU-BPM/RLCSD",
+        "commit": "a6f8afa7aa7fad82eca12984a3071840a6af4d50",
+        "commit_url": "https://github.com/THU-BPM/RLCSD/tree/a6f8afa7aa7fad82eca12984a3071840a6af4d50",
+        "selected_files": [
+          "src/self_distill_main.py",
+          "scripts/math_deepmath/run_qwen3_4b_rlcsd.sh"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.17199",
+    "title": "PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation",
+    "short_name": "PowerOPD",
+    "author_code_url": "https://github.com/EIT-NLP/PowerOPD",
+    "read_version": "arXiv 2606.17199v1",
+    "snapshots": [
+      {
+        "repo": "EIT-NLP/PowerOPD",
+        "commit": "65819e14a49c940fa7b2977f07872cabd6229129",
+        "commit_url": "https://github.com/EIT-NLP/PowerOPD/tree/65819e14a49c940fa7b2977f07872cabd6229129",
+        "selected_files": [
+          "factorized_gold/eval_callback.py",
+          "factorized_gold/eval_math.py",
+          "opd_dynamics/train.py",
+          "opd_dynamics/trainer.py"
+        ]
+      }
+    ],
+    "licence_access": "File-header and README statements retain their own scope. Complete-repository permissions and data/model terms require separate evidence.",
+    "repository_licence": "Repository-wide permission unestablished from the selected record.",
+    "submodules": "Full-repository submodules and pinned contents are unestablished.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixed commits and selected source files; complete repository,environment and reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2026.emnlp-main.1424",
+    "title": "On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents",
+    "short_name": "Guided-OPD",
+    "author_code_url": "https://github.com/Zzzz-166/Guided-OPD",
+    "read_version": "EMNLP 2026 proceedings",
+    "snapshots": [],
+    "licence_access": "Article, dataset and model terms follow their official entries. The author project entry is directly linked by the paper; no pinned source selection is displayed here. Code revision, licence and submodule scope follow the information available at that entry; scientific statements use the linked paper read version.",
+    "repository_licence": "Unestablished source licence scope.",
+    "submodules": "Submodule scope uninspected.",
+    "availability": "author_entry_only",
+    "scope": "Author project entry;scientific interpretation uses the linked paper read version.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2026.emnlp-main.2105",
+    "title": "OSPD: On-Policy Self-Distillation for Persona-Consistent Dialogue",
+    "short_name": "OSPD",
+    "author_code_url": "https://github.com/airaer1998/OSPD",
+    "read_version": "EMNLP 2026 proceedings",
+    "snapshots": [
+      {
+        "repo": "airaer1998/OSPD",
+        "commit": "f128cf5e05fad58abb9dc0841e5c6c7fd16b4e8f",
+        "commit_url": "https://github.com/airaer1998/OSPD/tree/f128cf5e05fad58abb9dc0841e5c6c7fd16b4e8f",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "pyproject.toml",
+          "requirements.txt",
+          "src/ospd/train/batching.py",
+          "src/ospd/train/curriculum.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision f128cf5e05fad58abb9dc0841e5c6c7fd16b4e8f has a 6-file selection covering Python/shell interfaces from verified immutable directory items: src/ospd/train/batching.py, src/ospd/train/curriculum.py; 0 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.27095",
+    "title": "Adversarial Dual On-Policy Distillation from Expressive Teacher",
+    "short_name": "FA-OPD",
+    "author_code_url": "https://github.com/vanzll/FA-OPD",
+    "read_version": "arXiv 2605.27095v2",
+    "snapshots": [
+      {
+        "repo": "vanzll/FA-OPD",
+        "commit": "de758e963b280da2b4dfd6211d42b7e99e7a8122",
+        "commit_url": "https://github.com/vanzll/FA-OPD/tree/de758e963b280da2b4dfd6211d42b7e99e7a8122",
+        "selected_files": [
+          "README.md",
+          "requirements.txt",
+          "faopd/main.py",
+          "faopd/drail.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision de758e963b280da2b4dfd6211d42b7e99e7a8122 has a 4-file selection covering Python/shell interfaces from verified immutable directory items: faopd/main.py, faopd/drail.py; 0 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2026.findings-emnlp.477",
+    "title": "On-Policy Distillation Meets Off-Policy GRPO: Training Compact Instruction-Following Rerankers",
+    "short_name": "OPD-GRPO Reranker",
+    "author_code_url": "https://github.com/vigneshprabhakar1998/emnlp-2026-artifact-release",
+    "read_version": "Findings EMNLP 2026 publisher PDF, pp.10001–10027",
+    "snapshots": [
+      {
+        "repo": "vigneshprabhakar1998/emnlp-2026-artifact-release",
+        "commit": "cd489f0a03d106d25f4e7f230db3c47ea587654f",
+        "commit_url": "https://github.com/vigneshprabhakar1998/emnlp-2026-artifact-release/tree/cd489f0a03d106d25f4e7f230db3c47ea587654f",
+        "selected_files": [
+          "scripts/training/launch.sh",
+          "scripts/evaluation/evaluate.py"
+        ],
+        "missing_requested_files": [
+          "README.md",
+          "requirements.txt",
+          "scripts/training/on_policy_rl.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision cd489f0a03d106d25f4e7f230db3c47ea587654f has a 2-file selection covering Python/shell interfaces from verified immutable directory items: scripts/training/launch.sh, scripts/evaluation/evaluate.py; 3 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.24143",
+    "title": "AsyncOPD: How Stale Can On-Policy Distillation Be?",
+    "short_name": "AsyncOPD",
+    "author_code_url": "https://github.com/furiosa-ai/async-opd",
+    "read_version": "arXiv 2606.24143v1",
+    "snapshots": [
+      {
+        "repo": "furiosa-ai/async-opd",
+        "commit": "db19a56106a8902d15b16ccfb383bd222e3e36d0",
+        "commit_url": "https://github.com/furiosa-ai/async-opd/tree/db19a56106a8902d15b16ccfb383bd222e3e36d0",
+        "selected_files": [
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "pyproject.toml",
+          "scripts/run_integration_tests.py",
+          "tests/test_kl_loss.py",
+          "tests/test_packing.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision db19a56106a8902d15b16ccfb383bd222e3e36d0 has a 7-file selection covering KL/packing tests and integration-test runner; 0 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are Apache-2.0, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.30923",
+    "title": "Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback",
+    "short_name": "NAIL / Noisy Expert OPD",
+    "author_code_url": "https://github.com/plau666/NAIL",
+    "read_version": "arXiv 2606.30923v1",
+    "snapshots": [
+      {
+        "repo": "plau666/NAIL",
+        "commit": "998afd0e7530efffeb769fa0af9718de901a3c31",
+        "commit_url": "https://github.com/plau666/NAIL/tree/998afd0e7530efffeb769fa0af9718de901a3c31",
+        "selected_files": [
+          "gsm/gsm_utils.py",
+          "gsm/trainers/mixed_kl.py"
+        ],
+        "missing_requested_files": [
+          "LICENSE",
+          "README.md",
+          "pyproject.toml",
+          "gsm/train.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 998afd0e7530efffeb769fa0af9718de901a3c31 has a 2-file selection covering Python/shell interfaces from verified immutable directory items: gsm/gsm_utils.py, gsm/trainers/mixed_kl.py; 4 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2604.28123",
+    "title": "Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL",
+    "short_name": "PRISM / Beyond SFT-to-RL",
+    "author_code_url": "https://github.com/XIAO4579/PRISM",
+    "read_version": "arXiv 2604.28123v3",
+    "snapshots": [
+      {
+        "repo": "XIAO4579/PRISM",
+        "commit": "6079044b69b5d69f0ffada2997cfee8433b79471",
+        "commit_url": "https://github.com/XIAO4579/PRISM/tree/6079044b69b5d69f0ffada2997cfee8433b79471",
+        "selected_files": [
+          "README.md",
+          "scripts/train/experiment/launch.sh",
+          "scripts/train/experiment/qwen3_vl_prism.sh"
+        ],
+        "missing_requested_files": [
+          "LICENSE"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 6079044b69b5d69f0ffada2997cfee8433b79471 has a 3-file selection covering Python/shell interfaces from verified immutable directory items: scripts/train/experiment/launch.sh, scripts/train/experiment/qwen3_vl_prism.sh; 1 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.09253",
+    "title": "Cornerstones or Stumbling Blocks? Deciphering the Rock Tokens in On-Policy Distillation",
+    "short_name": "Rock Tokens",
+    "author_code_url": "https://github.com/YuxuanJiang1/Rock-Token",
+    "read_version": "arXiv 2605.09253v1",
+    "snapshots": [
+      {
+        "repo": "YuxuanJiang1/Rock-Token",
+        "commit": "ed88d18d68cdae78d4cf6c2cfafc3b481656f3cc",
+        "commit_url": "https://github.com/YuxuanJiang1/Rock-Token/tree/ed88d18d68cdae78d4cf6c2cfafc3b481656f3cc",
+        "selected_files": [
+          "rock_detection/decode_rock_tokens.py",
+          "rock_detection/rock.py"
+        ],
+        "missing_requested_files": [
+          "README.md"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision ed88d18d68cdae78d4cf6c2cfafc3b481656f3cc has a 2-file selection covering Python/shell interfaces from verified immutable directory items: rock_detection/decode_rock_tokens.py, rock_detection/rock.py; 1 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.05204",
+    "title": "D-OPSD: On-Policy Self-Distillation for Continuously Tuning Step-Distilled Diffusion Models",
+    "short_name": "D-OPSD (image diffusion)",
+    "author_code_url": "https://github.com/vvvvvjdy/D-OPSD",
+    "read_version": "arXiv 2605.05204v1",
+    "snapshots": [
+      {
+        "repo": "vvvvvjdy/D-OPSD",
+        "commit": "dd806d22b545dbcafdc549329ad7da22f080b1d0",
+        "commit_url": "https://github.com/vvvvvjdy/D-OPSD/tree/dd806d22b545dbcafdc549329ad7da22f080b1d0",
+        "selected_files": [
+          "LICENSE",
+          "requirements.txt",
+          "flux2-klein_self-distill-edit/train_dopsd.py",
+          "flux2-klein_self-distill-edit/utils.py"
+        ],
+        "missing_requested_files": [
+          "README.md"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision dd806d22b545dbcafdc549329ad7da22f080b1d0 has a 4-file selection covering Python/shell interfaces from verified immutable directory items: flux2-klein_self-distill-edit/train_dopsd.py, flux2-klein_self-distill-edit/utils.py; 1 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are Apache-2.0, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2606.18195",
+    "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+    "short_name": "d-OPSD (Self-future dLLM)",
+    "author_code_url": "https://github.com/xingzhejun/d-opsd-code",
+    "read_version": "arXiv 2606.18195v1",
+    "snapshots": [
+      {
+        "repo": "xingzhejun/d-opsd-code",
+        "commit": "a3870ada165dc1677cd46264dd1a3a1075e68fc3",
+        "commit_url": "https://github.com/xingzhejun/d-opsd-code/tree/a3870ada165dc1677cd46264dd1a3a1075e68fc3",
+        "selected_files": [
+          "README.md",
+          "grpo_trainer.py",
+          "eval/run/gsm/opsd.sh"
+        ],
+        "missing_requested_files": [
+          "eval/run/math/opsd.sh"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision a3870ada165dc1677cd46264dd1a3a1075e68fc3 has a 3-file selection covering GRPO trainer and GSM launcher; 1 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are component-specific/unknown repository-wide terms, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2610.36477",
+    "title": "Proposing Better Rollouts for On-Policy Distillation",
+    "short_name": "MPOPD",
+    "author_code_url": "https://github.com/csr16/MPOPD",
+    "read_version": "arXiv 2610.36477v2",
+    "snapshots": [
+      {
+        "repo": "csr16/MPOPD",
+        "commit": "dd2fc38682a8e36f9e412b990d7f058f61e44705",
+        "commit_url": "https://github.com/csr16/MPOPD/tree/dd2fc38682a8e36f9e412b990d7f058f61e44705",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "requirements.txt",
+          "verl/verl/trainer/ppo/core_algos.py",
+          "verl/verl/trainer/ppo/ray_trainer.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision dd2fc38682a8e36f9e412b990d7f058f61e44705 has a 5-file selection covering PPO loss algorithms and Ray trainer; 0 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2607.05184",
+    "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+    "short_name": "Rethinking OPSD",
+    "author_code_url": "https://github.com/princeton-pli/rethinking-opsd-for-thinking-models",
+    "read_version": "arXiv 2607.05184v2",
+    "snapshots": [],
+    "licence_access": "Article, dataset and model terms follow their official entries. The author project entry is directly linked by the paper; no pinned source selection is displayed here. Code revision, licence and submodule scope follow the information available at that entry; scientific statements use the linked paper read version.",
+    "repository_licence": "Unestablished source licence scope.",
+    "submodules": "Submodule scope uninspected.",
+    "availability": "author_entry_only",
+    "scope": "Author project entry;scientific interpretation uses the linked paper read version.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2609.39757",
+    "title": "Revisiting On-policy Adversarial Black-Box Distillation: Calibrating Groupwise Reward Geometry for Effective Advantage Construction",
+    "short_name": "GRGC",
+    "author_code_url": "https://github.com/2018cx/GRGC",
+    "read_version": "arXiv 2609.39757v1",
+    "snapshots": [
+      {
+        "repo": "2018cx/GRGC",
+        "commit": "43b6f772e70849316b6597e431c95ab3b2ccf418",
+        "commit_url": "https://github.com/2018cx/GRGC/tree/43b6f772e70849316b6597e431c95ab3b2ccf418",
+        "selected_files": [
+          "LICENSE",
+          "start-dolly.sh",
+          "local_docker.sh",
+          "start-lmsys-gpt.sh"
+        ],
+        "missing_requested_files": [
+          "README.md",
+          "setup.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 43b6f772e70849316b6597e431c95ab3b2ccf418 has a 4-file selection covering model-service and container launchers; 2 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.30833",
+    "title": "Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation",
+    "short_name": "LGR / Supervision Fidelity Decay",
+    "author_code_url": "https://github.com/zui-jiang/LGR",
+    "read_version": "arXiv 2605.30833v1",
+    "snapshots": [
+      {
+        "repo": "zui-jiang/LGR",
+        "commit": "6c75a64485b9cfc0b008de9fdc1e103550486ed4",
+        "commit_url": "https://github.com/zui-jiang/LGR/tree/6c75a64485b9cfc0b008de9fdc1e103550486ed4",
+        "selected_files": [
+          "docs/implementation.md",
+          "README.md",
+          "scripts/exp258-distill-1.5B-v3.sh",
+          "scripts/train_lgr.sh",
+          "slime_tree/examples/on_policy_distillation/on_policy_distillation_gateway.py",
+          "slime_tree/slime/backends/megatron_utils/loss.py"
+        ]
+      }
+    ],
+    "licence_access": "README states MIT for root orchestration,Apache-2.0 for Slime/SGLang and separate third-party terms;the full LICENSE files are outside this selection.",
+    "repository_licence": "README states MIT for root orchestration,Apache-2.0 for Slime/SGLang and separate third-party terms;the full LICENSE files are outside this selection.",
+    "submodules": "Unknown outside selected files;full tree unacquired.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixedcommit selected source;full repository/environment/reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2608.12764",
+    "title": "Beyond Outcome Rewards: Step-Level Self-Distilled Policy Optimization for Deep Search Agents",
+    "short_name": "SSPO",
+    "author_code_url": "https://github.com/hkust-nlp/SSPO",
+    "read_version": "arXiv 2608.12764v1",
+    "snapshots": [
+      {
+        "repo": "hkust-nlp/SSPO",
+        "commit": "64b37a31976ac63341532cae4d7468e0d9f76b2b",
+        "commit_url": "https://github.com/hkust-nlp/SSPO/tree/64b37a31976ac63341532cae4d7468e0d9f76b2b",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "requirements.txt",
+          "rl/agent_trainer.py",
+          "rl/agent_zero_var_trainer.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 64b37a31976ac63341532cae4d7468e0d9f76b2b has a 5-file selection covering Python/shell interfaces from verified immutable directory items: rl/agent_trainer.py, rl/agent_zero_var_trainer.py; 0 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2605.10781",
+    "title": "Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR",
+    "short_name": "RLRT",
+    "author_code_url": "https://github.com/beanie00/self-distillation-analysis",
+    "read_version": "arXiv 2605.10781v1",
+    "snapshots": [
+      {
+        "repo": "beanie00/self-distillation-analysis",
+        "commit": "f067e2a80923c02f7385006c6020a5eef3eab9c5",
+        "commit_url": "https://github.com/beanie00/self-distillation-analysis/tree/f067e2a80923c02f7385006c6020a5eef3eab9c5",
+        "selected_files": [
+          "analyzing_reasoning_behavior/eval_with_hint.py",
+          "eval/check_epistemic_tokens.py",
+          "eval/eval.py",
+          "experiments/math/run_math_sdpo_qwen3_8b_small_question.sh",
+          "README.md",
+          "verl/trainer/ppo/core_algos.py",
+          "verl/workers/actor/dp_actor.py"
+        ]
+      }
+    ],
+    "licence_access": "The core_algos.py header states Apache-2.0;the full repository LICENSE is outside this selection and other components retain their own terms.",
+    "repository_licence": "The core_algos.py header states Apache-2.0;the full repository LICENSE is outside this selection and other components retain their own terms.",
+    "submodules": "Unknown outside selected files;full tree unacquired.",
+    "availability": "fixed_commit_selected_files",
+    "scope": "Fixedcommit selected source;full repository/environment/reproduction unestablished.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false
+  },
+  {
+    "id": "2611.37497",
+    "title": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+    "short_name": "SaT",
+    "author_code_url": "https://github.com/tum-pbs/Solver-as-Teacher",
+    "read_version": "arXiv 2611.37497v1",
+    "snapshots": [
+      {
+        "repo": "tum-pbs/Solver-as-Teacher",
+        "commit": "6aa6d73d35a66da74034839460e76b0acc80fa7a",
+        "commit_url": "https://github.com/tum-pbs/Solver-as-Teacher/tree/6aa6d73d35a66da74034839460e76b0acc80fa7a",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "pyproject.toml",
+          "examples/kolmogorov/evaluate.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 6aa6d73d35a66da74034839460e76b0acc80fa7a has a 4-file selection covering Kolmogorov evaluation entry; 0 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2611.12016",
+    "title": "Speculative Self-Distillation enables Efficient Knowledge Internalization",
+    "short_name": "SSD",
+    "author_code_url": "https://github.com/ShayanTalaei/SpeculativeSelfDistillation",
+    "read_version": "arXiv 2611.12016v1",
+    "snapshots": [
+      {
+        "repo": "ShayanTalaei/SpeculativeSelfDistillation",
+        "commit": "cccf657b6e67fb6f9a7f5353bf8062cc2bd16892",
+        "commit_url": "https://github.com/ShayanTalaei/SpeculativeSelfDistillation/tree/cccf657b6e67fb6f9a7f5353bf8062cc2bd16892",
+        "selected_files": [
+          "LICENSE",
+          "pyproject.toml",
+          "requirements.txt",
+          "setup.sh"
+        ],
+        "missing_requested_files": [
+          "README.md"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision cccf657b6e67fb6f9a7f5353bf8062cc2bd16892 has a 4-file selection covering installation script; 1 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are Apache-2.0, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2607.04751",
+    "title": "Trust Region Policy Distillation",
+    "short_name": "TOP-D",
+    "author_code_url": "https://github.com/xie-lab-ml/TOP-D",
+    "read_version": "arXiv 2607.04751v2",
+    "snapshots": [
+      {
+        "repo": "xie-lab-ml/TOP-D",
+        "commit": "7ef05c0ab84730443b8372657c89ca626100fe19",
+        "commit_url": "https://github.com/xie-lab-ml/TOP-D/tree/7ef05c0ab84730443b8372657c89ca626100fe19",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "recipe/opd/download_models.sh",
+          "recipe/opd/math_verify_reward.py",
+          "recipe/opd/run_qwen3_1p7b_base_qwen3_30a3b_teacher_dapo17k_topd_alpha0p1_16k_kl0.sh",
+          "recipe/opd/run_qwen3_1p7b_base_qwen3_teacher_dapo17k_common.sh",
+          "verl/verl/base_config.py",
+          "verl/verl/model_merger/__main__.py"
+        ],
+        "missing_requested_files": [
+          "NOTICE",
+          "recipe/opd/run_qwen3_1p7b_base_qwen3_30a3b_teacher_dapo17k_naive_topd_alpha0p1_16k_kl0.sh",
+          "recipe/opd/run_qwen3_1p7b_base_qwen3_30a3b_teacher_dapo17k_opd_16k_kl0.sh"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision7ef05c0ab84730443b8372657c89ca626100fe19 has a8-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another3 requested files are unacquired and listed separately. Selected licence/notice labels areApache-2.0,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2605.06094",
+    "title": "VISD: Enhancing Video Reasoning via Structured Self-Distillation",
+    "short_name": "VISD",
+    "author_code_url": "https://github.com/Koreyoshi01/VISD",
+    "read_version": "arXiv 2605.06094v5",
+    "snapshots": [
+      {
+        "repo": "Koreyoshi01/VISD",
+        "commit": "326b195b0bdd16a935655944f30213bdb4bfefa3",
+        "commit_url": "https://github.com/Koreyoshi01/VISD/tree/326b195b0bdd16a935655944f30213bdb4bfefa3",
+        "selected_files": [
+          "README.md",
+          "src/r1-v/configs/ddp.yaml",
+          "src/r1-v/configs/zero2.yaml",
+          "src/r1-v/configs/zero3.yaml",
+          "src/r1-v/src/open_r1/phase2/grpo_trainer.py",
+          "src/r1-v/src/open_r1/phase2/grpo_trainer_phase2_teacher.py",
+          "src/r1-v/src/open_r1/phase2/phase2_process_feedback_config.py"
+        ],
+        "missing_requested_files": [
+          "src/r1-v/configs/data_root.py",
+          "src/r1-v/src/open_r1/phase2/grpo_trainer_visd.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision326b195b0bdd16a935655944f30213bdb4bfefa3 has a7-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another2 requested files are unacquired and listed separately. Selected licence/notice labels arecomponent-specific/unknown repository-wide terms,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2605.29343",
+    "title": "Draft-OPD: On-Policy Distillation for Speculative Draft Models",
+    "short_name": "Draft-OPD",
+    "author_code_url": "https://github.com/Simplified-Reasoning/Draft-OPD",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1139",
+    "snapshots": [
+      {
+        "repo": "Simplified-Reasoning/Draft-OPD",
+        "commit": "d6f0ec859321959785c65b59eb311fd25f042158",
+        "commit_url": "https://github.com/Simplified-Reasoning/Draft-OPD/tree/d6f0ec859321959785c65b59eb311fd25f042158",
+        "selected_files": [
+          "verl/scripts/generate_trainer_config.sh",
+          "verl/tests/test_base_config_on_cpu.py",
+          "verl/verl/base_config.py",
+          "diffusion/dflash/eval_config/8_gpu.yaml",
+          "diffusion/dflash/eval_config/four_gpu_final.yaml",
+          "diffusion/dflash/eval_config/two_gpu_example.yaml",
+          "sglang-dflash/test/lm_eval_configs/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.yaml"
+        ],
+        "missing_requested_files": [
+          "README.md",
+          "sglang-dflash/python/sglang/global_config.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revisiond6f0ec859321959785c65b59eb311fd25f042158 has a7-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another2 requested files are unacquired and listed separately. Selected licence/notice labels arecomponent-specific/unknown repository-wide terms,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.208",
+    "title": "H-OPD: Confidence Aware Heterogeneous Multi-Teacher Multimodal On-policy Distillation",
+    "short_name": "H-OPD",
+    "author_code_url": "https://github.com/buptyqx/H-OPD",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.208",
+    "snapshots": [
+      {
+        "repo": "buptyqx/H-OPD",
+        "commit": "dcff686b770fd24e58cabb94c58f051ab772ac83",
+        "commit_url": "https://github.com/buptyqx/H-OPD/tree/dcff686b770fd24e58cabb94c58f051ab772ac83",
+        "selected_files": [
+          "README.md",
+          "scripts/__init__.py",
+          "scripts/converter_hf_to_mcore.py",
+          "scripts/diagnose.py",
+          "scripts/generate_trainer_config.sh",
+          "scripts/init_random_model.py",
+          "scripts/install_sglang_mcore_npu.sh",
+          "scripts/install_vllm_sglang_mcore.sh",
+          "scripts/legacy_model_merger.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision dcff686b770fd24e58cabb94c58f051ab772ac83 has a 9-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. All files requested for this selection are available. Selected licence/notice labels are component-specific/unknown repository-wide terms, with component-specific scope; the inspected tree lists 0 gitlinks and submodule contents are unacquired. Full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.1102",
+    "title": "SecOPD: Mitigating Adaptive Prompt Injections by On-Policy Distillation",
+    "short_name": "SecOPD",
+    "author_code_url": "https://github.com/pppyb/SecOPD",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1102",
+    "snapshots": [
+      {
+        "repo": "pppyb/SecOPD",
+        "commit": "571502a2a315c4b8820dd878d4569e2a2222cb88",
+        "commit_url": "https://github.com/pppyb/SecOPD/tree/571502a2a315c4b8820dd878d4569e2a2222cb88",
+        "selected_files": [
+          "LICENSE",
+          "scripts/write_eval_configs.py",
+          "tests/test_release_configs.py",
+          "evaluation/pismith/train_attacker.sh",
+          "evaluation/sep/config.py",
+          "training/tinker/setup.sh",
+          "training/tinker/train_full_kl_qwen36.sh",
+          "evaluation/pismith/configs/judge_gemini.example.yaml"
+        ],
+        "missing_requested_files": [
+          "README.md",
+          "evaluation/pismith/configs/piarena_qwen36_full_kl.yaml"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision571502a2a315c4b8820dd878d4569e2a2222cb88 has a8-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another2 requested files are unacquired and listed separately. Selected licence/notice labels arecomponent-specific/unknown repository-wide terms,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Unestablished repository-wide terms.",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.324",
+    "title": "ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation",
+    "short_name": "ViCuR",
+    "author_code_url": "https://github.com/tiankanghui/ViCuR",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.324",
+    "snapshots": [
+      {
+        "repo": "tiankanghui/ViCuR",
+        "commit": "6836aebe9a6a4d71c334fb81ccf9285b83a672b7",
+        "commit_url": "https://github.com/tiankanghui/ViCuR/tree/6836aebe9a6a4d71c334fb81ccf9285b83a672b7",
+        "selected_files": [
+          ".gitmodules",
+          "LICENSE",
+          "Notice.txt",
+          "README.md",
+          "examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh",
+          "examples/dppo_trainer/run_qwen30b_dppo.sh",
+          "examples/fapo_trainer/prepare_data.py",
+          "examples/fapo_trainer/reward_fn.py",
+          "examples/fapo_trainer/run_qwen_7b_rm_colocate.sh",
+          "examples/fapo_trainer/run_qwen_7b_rm_standalone.sh",
+          "examples/gdpo_trainer/run_qwen1_5b_gdpo.sh",
+          "scripts/generate_trainer_config.sh"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 6836aebe9a6a4d71c334fb81ccf9285b83a672b7 has a 12-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. All files requested for this selection are available. Selected licence/notice labels are Apache-2.0, with component-specific scope; the inspected tree lists 0 gitlinks and submodule contents are unacquired. Full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.findings-emnlp.832",
+    "title": "OPD-Evolver: Cultivating Holistic Agent Evolver via On-Policy Distillation",
+    "short_name": "OPD-Evolver",
+    "author_code_url": "https://github.com/bingreeky/opd-evolver",
+    "read_version": "EMNLP 2026 proceedings 2026.findings-emnlp.832",
+    "snapshots": [
+      {
+        "repo": "bingreeky/opd-evolver",
+        "commit": "8e563eda420581043132a69be50241bfe05e881a",
+        "commit_url": "https://github.com/bingreeky/opd-evolver/tree/8e563eda420581043132a69be50241bfe05e881a",
+        "selected_files": [
+          ".gitmodules",
+          "LICENSE",
+          "README.md",
+          "scripts/train/__init__.py",
+          "scripts/train/common/prepend_python_nvjitlink_ld_path.sh",
+          "scripts/train/common/resolve_hf_model_dir.sh",
+          "scripts/train/megatrain_sql/__init__.py",
+          "scripts/train/megatrain_sql/build_sql_grpo_dataset.py",
+          "scripts/train/megatrain_sql/build_sql_grpo_dataset_success_only.py",
+          "scripts/train/megatrain_sql/run_qwen3_5_9b_sql_megatrain.sh",
+          "scripts/train/megatrain_sql/sql_interaction_config.yaml"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision8e563eda420581043132a69be50241bfe05e881a has a11-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another0 requested files are unacquired and listed separately. Selected licence/notice labels areApache-2.0,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.findings-emnlp.631",
+    "title": "Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR",
+    "short_name": "OPD-then-RL",
+    "author_code_url": "https://github.com/StringNLPLAB/opd-rlvr",
+    "read_version": "EMNLP 2026 proceedings 2026.findings-emnlp.631",
+    "snapshots": [
+      {
+        "repo": "StringNLPLAB/opd-rlvr",
+        "commit": "f5fd333736495608acd9415a60cd7568593aa1d4",
+        "commit_url": "https://github.com/StringNLPLAB/opd-rlvr/tree/f5fd333736495608acd9415a60cd7568593aa1d4",
+        "selected_files": [
+          "LICENSE",
+          "NOTICE",
+          "README.md",
+          "scripts/train_logic.sh"
+        ],
+        "missing_requested_files": [
+          "verl/verl/trainer/ppo/ray_trainer.py",
+          "scripts/train_math.sh"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision f5fd333736495608acd9415a60cd7568593aa1d4 has a 4-file selection covering logic-task training launcher; 2 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are Apache-2.0, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.1554",
+    "title": "MoralSteer: Safety-Preserving Fidelity Gains in Morally Complex Role-Playing via Theory-Guided On-Policy Self-Distillation",
+    "short_name": "MoralSteer",
+    "author_code_url": "https://github.com/Sii-yuning/MoralSteer",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1554",
+    "snapshots": [
+      {
+        "repo": "Sii-yuning/MoralSteer",
+        "commit": "530e3b2bf600537b9f94e531cb860263dee33aeb",
+        "commit_url": "https://github.com/Sii-yuning/MoralSteer/tree/530e3b2bf600537b9f94e531cb860263dee33aeb",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "training/configs/accelerate_fsdp.yaml",
+          "training/configs/opd_stage1.yaml",
+          "training/configs/opd_stage2.yaml",
+          "training/configs/opd_stage3.yaml",
+          "training/data_utils/__init__.py",
+          "training/data_utils/build_tier1.py",
+          "training/train_opd.py",
+          "training/train_sft_warmup.py"
+        ],
+        "missing_requested_files": []
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision 530e3b2bf600537b9f94e531cb860263dee33aeb has a 10-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. All files requested for this selection are available. Selected licence/notice labels are Apache-2.0, with component-specific scope; the inspected tree lists 0 gitlinks and submodule contents are unacquired. Full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.1931",
+    "title": "Call Neighbours Yourself: Graph Walks with Destination-Conditioned On-Policy Self-Distillation",
+    "short_name": "CNY",
+    "author_code_url": "https://github.com/superallen13/CNY",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1931",
+    "snapshots": [
+      {
+        "repo": "superallen13/CNY",
+        "commit": "5475b2d87db0e65715b4c9d40ca7886c8cabb146",
+        "commit_url": "https://github.com/superallen13/CNY/tree/5475b2d87db0e65715b4c9d40ca7886c8cabb146",
+        "selected_files": [
+          "NOTICE",
+          "README.md",
+          "configs/eval.yaml",
+          "scripts/sbatch_train.sh",
+          "slime/train.py",
+          "slime/train_async.py",
+          "walker/config.py"
+        ],
+        "missing_requested_files": [
+          "LICENSE",
+          "configs/train_qwen2.5-14b.yaml",
+          "configs/train_qwen2.5-7b.yaml",
+          "slime/tests/test_opd_action_mask.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision5475b2d87db0e65715b4c9d40ca7886c8cabb146 has a7-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another4 requested files are unacquired and listed separately. Selected licence/notice labels areApache-2.0,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.1115",
+    "title": "Rubric-Aware Multi-Expert Online Policy Distillation for Chinese Elementary School Essay Writing",
+    "short_name": "RA-MOPD",
+    "author_code_url": "https://github.com/TW-NLP/MOPD",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1115",
+    "snapshots": [],
+    "licence_access": "Article, dataset and model terms follow their official entries. The author project entry is directly linked by the paper; no pinned source selection is displayed here. Code revision, licence and submodule scope follow the information available at that entry; scientific statements use the linked paper read version.",
+    "repository_licence": "Unestablished source licence scope.",
+    "submodules": "Submodule scope uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "author_entry_only",
+    "scope": "Author project entry;scientific interpretation uses the linked paper read version."
+  },
+  {
+    "id": "2510.14974",
+    "title": "pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation",
+    "short_name": "pi-Flow",
+    "author_code_url": "https://github.com/Lakonik/piFlow",
+    "read_version": "arXiv2510.14974v3 HTML",
+    "snapshots": [],
+    "licence_access": "Article, dataset and model terms follow their official entries. The author project entry is directly linked by the paper; no pinned source selection is displayed here. Code revision, licence and submodule scope follow the information available at that entry; scientific statements use the linked paper read version.",
+    "repository_licence": "Unestablished source licence scope.",
+    "submodules": "Submodule scope uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "author_entry_only",
+    "scope": "Author project entry;scientific interpretation uses the linked paper read version."
+  },
+  {
+    "id": "2026.emnlp-main.1286",
+    "title": "MENTOR: Reinforcement Learning via Flexible Teacher-Optimized Rewards for Tool-Use Distillation",
+    "short_name": "MENTOR",
+    "author_code_url": "https://github.com/choics2623/MENTOR-RL",
+    "read_version": "EMNLP 2026 proceedings 2026.emnlp-main.1286",
+    "snapshots": [
+      {
+        "repo": "choics2623/MENTOR-RL",
+        "commit": "a15859124280e981259f544b6e526708b85c9cce",
+        "commit_url": "https://github.com/choics2623/MENTOR-RL/tree/a15859124280e981259f544b6e526708b85c9cce",
+        "selected_files": [
+          "LICENSE",
+          "README.md",
+          "scripts/evaluation/eval_config.yaml",
+          "scripts/serving/retriever_config.yaml",
+          "scripts/serving/retriever_config_sample.yaml",
+          "scripts/train/train_qwen2.5.sh",
+          "scripts/train/train_qwen3_sample.sh",
+          "src/flashrag/config/basic_config.yaml"
+        ],
+        "missing_requested_files": [
+          "scripts/train/train_qwen3.sh",
+          "src/flashrag/config/__init__.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revisiona15859124280e981259f544b6e526708b85c9cce has a8-file selection with SHA256 and exact commit-tree Git blob SHA1 matches. Another2 requested files are unacquired and listed separately. Selected licence/notice labels areMIT,with component-specific scope;the inspected tree lists0 gitlinks and submodule contents are unacquired. Python policy internals are outside this selection. Full repository,paper/code version equivalence,environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "0 gitlinks in inspected tree;contents unacquired.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2509.14257",
+    "title": "Student-Centered Distillation Narrows the Agentic Gap Between Small and Large LLMs",
+    "short_name": "SCoRe",
+    "author_code_url": "https://github.com/haruhi-sudo/SCoRe",
+    "read_version": "arXiv:2509.14257v3;author-labelled camera-ready;ICML 2026 formal identity independently verified;formal PDF uninspected",
+    "snapshots": [
+      {
+        "repo": "haruhi-sudo/SCoRe",
+        "commit": "bdcedbe93db27e361215a17b80686fff2ce44b9c",
+        "commit_url": "https://github.com/haruhi-sudo/SCoRe/tree/bdcedbe93db27e361215a17b80686fff2ce44b9c",
+        "selected_files": [
+          "README.md",
+          "RL/setup.py",
+          "RL/verl/base_config.py"
+        ],
+        "missing_requested_files": [
+          "RL/verl/protocol.py"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision bdcedbe93db27e361215a17b80686fff2ce44b9c has a 3-file selection covering Python/shell interfaces from verified immutable directory items: RL/setup.py, RL/verl/base_config.py; 1 unacquired requested files retain explicit resource exceptions. Version identity links author repository/immutable-directory currentOid, literal directory items and fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob hashes are uninspected. Selected licence/notice/header labels are Apache-2.0, with component-specific scope. Submodule metadata and contents are uninspected. Training, detection and configuration interfaces follow the listed file scope; complete policy internals, repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "Apache-2.0",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  },
+  {
+    "id": "2026.emnlp-main.624",
+    "title": "EDGE: Experience-Distillation for Guided Exploration in Agentic Reinforcement Learning",
+    "short_name": "EDGE",
+    "author_code_url": "https://github.com/xvolcano02/EDGE",
+    "read_version": "Formal EMNLP2026 main PDF;publication October2026;23pages",
+    "snapshots": [
+      {
+        "repo": "xvolcano02/EDGE",
+        "commit": "c91bfbfd5d5e0d843b875910bfac21f798506766",
+        "commit_url": "https://github.com/xvolcano02/EDGE/tree/c91bfbfd5d5e0d843b875910bfac21f798506766",
+        "selected_files": [
+          "LICENSE",
+          "pyproject.toml",
+          "setup.py"
+        ],
+        "missing_requested_files": [
+          "Notice.txt",
+          "README.md"
+        ]
+      }
+    ],
+    "licence_access": "Article,dataset and model terms retain their official-entry scopes. The author revision c91bfbfd5d5e0d843b875910bfac21f798506766 has a 3-file selection covering dependency installation configuration; 2 unacquired requested files are listed with resource exceptions. Version binding uses the author repository homepage currentOid and immutable fullcommit raw URLs. Per-file SHA256, computed Git blob SHA1 and ZIP CRC are recorded; independent tree-blob metadata was not acquired. Selected licence/notice labels are MIT, with component-specific scope. Submodule metadata and contents are uninspected. The selection covers the listed runtime roles; policy internals, full repository, paper/code version equivalence, environment and reproduction require separate verification.",
+    "repository_licence": "MIT",
+    "submodules": "Submodule metadata and contents uninspected.",
+    "complete_environment_established": false,
+    "independent_reproduction_established": false,
+    "availability": "fixed_commit_selected_files",
+    "scope": "Bounded fixedcommit text source with missing files declared;full repository/environment unestablished."
+  }
+]
