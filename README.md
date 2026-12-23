@@ -62,6 +62,7 @@ Figure 2 · Yu Wang et al. · [Paper](https://aclanthology.org/2026.emnlp-main.1
 
 - **2026-12-11**: Extended the complete English analyses and mechanism comparisons. [TGPO](https://aclanthology.org/2026.findings-emnlp.1172/),[Sparse-to-Dense](https://aclanthology.org/2026.findings-emnlp.639/) and [KAT](https://aclanthology.org/2026.emnlp-main.1817/) retain formal EMNLP records separately from their read arXiv revisions. Comparisons now explicitly retain OPCD’s test-checkpoint selection, PreserveReward’s Qwen3.5-397B filter and CodeR1-12K’s dataset identity.
 
+
 ## Contents
 
 - [Research Insights](#research-insights)
