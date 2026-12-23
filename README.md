@@ -18,6 +18,8 @@ Figure 2 · Yu Wang et al. · [Paper](https://aclanthology.org/2026.emnlp-main.1
 
 ## News
 
+- **2026-12-23**: Linked GKD to the [ICLR 2024 proceedings](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html) and retained the June 2023 first submission and v3 experiment notes.
+
 - **2026-12-12**: Added fixed-revision links for [OSPD](https://github.com/airaer1998/OSPD/tree/f128cf5e05fad58abb9dc0841e5c6c7fd16b4e8f) batching/curriculum interfaces, [NAIL / Noisy Expert OPD](https://github.com/plau666/NAIL/tree/998afd0e7530efffeb769fa0af9718de901a3c31) mixed-KL trainer, [D-OPSD (image diffusion)](https://github.com/vvvvvjdy/D-OPSD/tree/dd806d22b545dbcafdc549329ad7da22f080b1d0) training code and [SSPO](https://github.com/hkust-nlp/SSPO/tree/64b37a31976ac63341532cae4d7468e0d9f76b2b) agent trainers. The source index separates loss computation, batch construction and agent-training configuration by file.
 
 - **2026-12-12**: Expanded fixed-revision source indexes for [MENTOR](https://github.com/choics2623/MENTOR-RL/tree/a15859124280e981259f544b6e526708b85c9cce) · [CNY](https://github.com/superallen13/CNY/tree/5475b2d87db0e65715b4c9d40ca7886c8cabb146) · [MoralSteer](https://github.com/Sii-yuning/MoralSteer/tree/530e3b2bf600537b9f94e531cb860263dee33aeb) · [OPD-Evolver](https://github.com/bingreeky/opd-evolver/tree/8e563eda420581043132a69be50241bfe05e881a) · [ViCuR](https://github.com/tiankanghui/ViCuR/tree/6836aebe9a6a4d71c334fb81ccf9285b83a672b7) · [SecOPD](https://github.com/pppyb/SecOPD/tree/571502a2a315c4b8820dd878d4569e2a2222cb88) · [H-OPD](https://github.com/buptyqx/H-OPD/tree/dcff686b770fd24e58cabb94c58f051ab772ac83) · [Draft-OPD](https://github.com/Simplified-Reasoning/Draft-OPD/tree/d6f0ec859321959785c65b59eb311fd25f042158) · [VISD](https://github.com/Koreyoshi01/VISD/tree/326b195b0bdd16a935655944f30213bdb4bfefa3) · [TOP-D](https://github.com/xie-lab-ml/TOP-D/tree/7ef05c0ab84730443b8372657c89ca626100fe19). The76-file selection pairs training/implementation entries with licence,missing-file and submodule conditions.
@@ -506,9 +508,9 @@ Entries descend by first known release within each topic; formal-record date pre
 
   DistiLLM-2 combines skew forward and reverse KL contrastively on teacher- and student-generated responses, with paired-data curation and curriculum-dependent weighting.
 
-- **[2023-06] [GKD] On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** · arXiv 2023 · preprint
+- **[2023-06] [GKD] On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** · ICLR 2024 · published
 
-  [Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3) · [Details](docs/paper-notes.md#gkd)
+  [Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3) · [Formal](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html) · [Details](docs/paper-notes.md#gkd)
 
   GKD treats the proportion λ of student-generated trajectories and the token-distribution divergence as independent design choices. This unifies supervised, mixed and on-policy distillation and permits integration with reinforcement learning.
 

@@ -521,7 +521,7 @@
 
 **On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes**
 
-[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3)
+[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3) · [Formal](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html)
 
 **Task**: Distill summarization, translation and arithmetic reasoning from student-generated mistakes.
 

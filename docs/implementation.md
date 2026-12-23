@@ -156,7 +156,7 @@ minillm/evaluate_exposure_bias.py; minillm/evaluate_main.py; minillm/train_minil
 
 ## GKD
 
-[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3)
+[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3) · [Formal](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html)
 
 
 

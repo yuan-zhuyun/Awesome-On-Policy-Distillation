@@ -1105,9 +1105,9 @@
     "date_kind": "arxiv_first_submission",
     "first_arxiv_date": "2023-06-23",
     "updated_date": "2024-01-17",
-    "venue": "arXiv 2023",
-    "publication_status": "preprint",
-    "venue_url": "",
+    "venue": "ICLR 2024",
+    "publication_status": "published",
+    "venue_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html",
     "paper_url": "https://arxiv.org/abs/2306.13649v3",
     "pdf_url": "https://arxiv.org/pdf/2306.13649v3",
     "body_url": "https://arxiv.org/html/2306.13649v3",
@@ -1136,9 +1136,10 @@
     "code_snapshots": [],
     "curation_bucket": "classic",
     "research_scope": "on_policy_core",
-    "formal_identity_evidence_level": "not_established",
+    "formal_identity_evidence_level": "official_primary_record",
     "designated_2026_identity_verified": false,
-    "core_2026_eligible": false
+    "core_2026_eligible": false,
+    "formal_conference_month": "2024-05"
   },
   {
     "id": "2605.11182",

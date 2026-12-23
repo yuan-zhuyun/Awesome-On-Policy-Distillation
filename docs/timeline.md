@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- |
 | DAgger | 2010-11-02 | 2010-11-02 | 2011-03-16 | arXiv 1011.0686v3 | [AISTATS 2011](https://proceedings.mlr.press/v15/ross11a.html); published |
 | MiniLLM | 2023-06-14 | 2023-06-14 | 2026-01-31 | arXiv 2306.08543v6 | [ICLR 2024](https://openreview.net/notes/edits/attachment?id=3WaZmFp0Sq&name=pdf); published |
-| GKD | 2023-06-23 | 2023-06-23 | 2024-01-17 | arXiv 2306.13649v3 | arXiv 2023; preprint |
+| GKD | 2023-06-23 | 2023-06-23 | 2024-01-17 | arXiv 2306.13649v3 | [ICLR 2024](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html); published |
 | DistiLLM-2 | 2025-03-10 | 2025-03-10 | 2025-05-30 | arXiv 2503.07067v2 | [ICML 2025](https://proceedings.mlr.press/v267/ko25a.html); published |
 | SCoRe | 2025-09-12 | 2025-09-12 | 2026-07-23 | arXiv:2509.14257v3;author-labelled camera-ready;ICML 2026 formal identity independently verified;formal PDF uninspected | [ICML 2026 Main](https://proceedings.mlr.press/v306/lyu26j.html); published |
 | FA-OPD | 2025-10-10 | 2026-05-26 | 2026-06-01 | arXiv 2605.27095v2 | [ICML 2026](https://proceedings.mlr.press/v306/wan26n.html); published |

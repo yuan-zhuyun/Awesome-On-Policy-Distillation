@@ -392,9 +392,9 @@ Read version: arXiv 2306.08543v6. Sections 2.1–2.3, Section 3.1/Table 1, Appen
 
 ## GKD
 
-**On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** · arXiv 2023 · preprint
+**On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** · ICLR 2024 · published
 
-[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3)
+[Paper](https://arxiv.org/abs/2306.13649v3) · [PDF](https://arxiv.org/pdf/2306.13649v3) · [Formal](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html)
 
 **Contribution**: GKD treats the proportion λ of student-generated trajectories and the token-distribution divergence as independent design choices. This unifies supervised, mixed and on-policy distillation and permits integration with reinforcement learning.
 
